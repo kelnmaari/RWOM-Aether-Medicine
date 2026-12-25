@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_StabilizationPod.label>bacia de estabilização de éter</TM_AM_StabilizationPod.label>
+  <TM_AM_StabilizationPod.description>Uma bacia de pedra alimentada por cristais puros ou de Anima. Remove gradualmente exaustão mágica, sobrecarga de Éter, frio necrótico, pavor do Vazio e silêncio em aliados em um raio de 2,9 células.</TM_AM_StabilizationPod.description>
+  <TM_AM_AntimagicDamper.label>amortecedor antimágico</TM_AM_AntimagicDamper.label>
+  <TM_AM_AntimagicDamper.description>Um implante neural que reduz os danos de Miasma Necrótico, pavor do Vazio e sobrecarga. Concede a peões comuns uma suave clareza antimágica mesmo fora do vácuo.</TM_AM_AntimagicDamper.description>
+  <TM_AM_AnimaCompress.label>compressa de anima</TM_AM_AnimaCompress.label>
+  <TM_AM_AnimaCompress.description>Uma compressa calmante. Alivia exaustão mágica e sobrecarga de Éter, concedendo uma leve Graça de Anima.</TM_AM_AnimaCompress.description>
+  <TM_AM_MiasmaPurifier.label>purificador de miasma</TM_AM_MiasmaPurifier.label>
+  <TM_AM_MiasmaPurifier.description>Um elixir purificante que remove frio necrótico, pavor do Vazio e silêncio etéreo leve.</TM_AM_MiasmaPurifier.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_StabilizationPod.label>エーテル安定化槽</TM_AM_StabilizationPod.label>
+  <TM_AM_StabilizationPod.description>純粋マナ結晶またはアニマ結晶を動力とする石造の槽。半径2.9セル内の味方から、魔力枯渇・エーテル過負荷・死霊の冷気・虚空の恐怖・魔力沈黙を徐々に取り除きます。</TM_AM_StabilizationPod.description>
+  <TM_AM_AntimagicDamper.label>対魔ダンパー</TM_AM_AntimagicDamper.label>
+  <TM_AM_AntimagicDamper.description>死霊瘴気・虚空の恐怖・過負荷による被害を軽減する神経インプラント。通常のポーンには真空外でも穏やかな対魔の明晰を与えます。</TM_AM_AntimagicDamper.description>
+  <TM_AM_AnimaCompress.label>アニマ湿布</TM_AM_AnimaCompress.label>
+  <TM_AM_AnimaCompress.description>心を鎮める湿布薬。魔力枯渇とエーテル過負荷を取り除き、穏やかなアニマの恩寵をもたらします。</TM_AM_AnimaCompress.description>
+  <TM_AM_MiasmaPurifier.label>瘴気浄化薬</TM_AM_MiasmaPurifier.label>
+  <TM_AM_MiasmaPurifier.description>死霊の冷気・虚空の恐怖・軽度のエーテル沈黙を取り除く浄化の霊薬。</TM_AM_MiasmaPurifier.description>
+</LanguageData>

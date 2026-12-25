@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_StabilizationPod.label>eter dengeleme havuzu</TM_AM_StabilizationPod.label>
+  <TM_AM_StabilizationPod.description>Saf veya Anima kristalleriyle çalışan taş havuz. 2.9 kare yarıçapındaki dostlardan büyülü bitkinliği, Eter aşırı yüklenmesini, nekrotik soğuğu, Hiçlik dehşetini ve susturulmayı kademeli olarak giderir.</TM_AM_StabilizationPod.description>
+  <TM_AM_AntimagicDamper.label>antibüyü sönümleyici</TM_AM_AntimagicDamper.label>
+  <TM_AM_AntimagicDamper.description>Nekrotik Miazma, Hiçlik dehşeti ve aşırı yüklenme zararını azaltan nöro-implant. Vakum dışında sıradan piyonlara hafif Antibüyü Berraklığı verir.</TM_AM_AntimagicDamper.description>
+  <TM_AM_AnimaCompress.label>anima kompresi</TM_AM_AnimaCompress.label>
+  <TM_AM_AnimaCompress.description>Yatıştırıcı kompres. Hafif Anima Lütfu verirken büyülü bitkinliği ve Eter aşırı yüklenmesini giderir.</TM_AM_AnimaCompress.description>
+  <TM_AM_MiasmaPurifier.label>miazma arındırıcısı</TM_AM_MiasmaPurifier.label>
+  <TM_AM_MiasmaPurifier.description>Nekrotik soğuğu, Hiçlik dehşetini ve hafif Eter susturulmasını gideren arındırıcı iksir.</TM_AM_MiasmaPurifier.description>
+</LanguageData>

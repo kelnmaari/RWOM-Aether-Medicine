@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_StabilizationPod.label>以太稳定池</TM_AM_StabilizationPod.label>
+  <TM_AM_StabilizationPod.description>以纯净水晶或灵树水晶驱动的石质水池。可逐步消除半径 2.9 格内友方单位的魔力枯竭、以太过载、死灵寒意、虚空恐惧与沉默状态。</TM_AM_StabilizationPod.description>
+  <TM_AM_AntimagicDamper.label>反魔力阻尼器</TM_AM_AntimagicDamper.label>
+  <TM_AM_AntimagicDamper.description>降低死灵瘴气、虚空恐惧与过载伤害的神经植入体。在真空区外也可为普通单位提供轻微的反魔清明。</TM_AM_AntimagicDamper.description>
+  <TM_AM_AnimaCompress.label>灵树敷布</TM_AM_AnimaCompress.label>
+  <TM_AM_AnimaCompress.description>具有安抚功效的敷布。可消除魔力枯竭与以太过载，并赋予轻度仙灵恩泽。</TM_AM_AnimaCompress.description>
+  <TM_AM_MiasmaPurifier.label>瘴气净化剂</TM_AM_MiasmaPurifier.label>
+  <TM_AM_MiasmaPurifier.description>可消除死灵寒意、虚空恐惧与轻度以太沉默的净化药剂。</TM_AM_MiasmaPurifier.description>
+</LanguageData>

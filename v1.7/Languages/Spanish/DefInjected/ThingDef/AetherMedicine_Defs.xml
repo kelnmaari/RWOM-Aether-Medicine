@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_StabilizationPod.label>pila de estabilización de éter</TM_AM_StabilizationPod.label>
+  <TM_AM_StabilizationPod.description>Estanque de piedra alimentado por cristales puros o de Ánima. Elimina gradualmente el agotamiento mágico, la sobrecarga de éter, el frío necrótico, el terror del vacío y el silencio arcano de los aliados en un radio de 2.9 casillas.</TM_AM_StabilizationPod.description>
+  <TM_AM_AntimagicDamper.label>amortiguador antimágico</TM_AM_AntimagicDamper.label>
+  <TM_AM_AntimagicDamper.description>Implante neuronal que reduce el daño del Miasma necrótico, el terror del vacío y la sobrecarga. Otorga a los peones comunes una suave claridad antimágica fuera del vacío.</TM_AM_AntimagicDamper.description>
+  <TM_AM_AnimaCompress.label>compresa de ánima</TM_AM_AnimaCompress.label>
+  <TM_AM_AnimaCompress.description>Compresa calmante. Alivia el agotamiento mágico y la sobrecarga de éter, otorgando una leve Gracia de Ánima.</TM_AM_AnimaCompress.description>
+  <TM_AM_MiasmaPurifier.label>purificador de miasma</TM_AM_MiasmaPurifier.label>
+  <TM_AM_MiasmaPurifier.description>Elixir purificador que elimina el frío necrótico, el terror del vacío y el silencio etéreo leve.</TM_AM_MiasmaPurifier.description>
+</LanguageData>

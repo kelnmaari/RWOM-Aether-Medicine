@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_StabilizationPod.label>ефірна купіль стабілізації</TM_AM_StabilizationPod.label>
+  <TM_AM_StabilizationPod.description>Кам’яний басейн, що працює на чистих кристалах або кристалах Аніми. Поступово знімає магічне виснаження, перевантаження ефіру, некротичний холод, жах Порожнечі та німоту в союзників у радіусі 2.9 клітинок.</TM_AM_StabilizationPod.description>
+  <TM_AM_AntimagicDamper.label>антимагічний демпфер</TM_AM_AntimagicDamper.label>
+  <TM_AM_AntimagicDamper.description>Нейроімплант, що зменшує шкоду від некротичних міазм, жаху Порожнечі та перевантаження. Дарує звичайним пішакам м’яку антимагічну ясність поза вакуумом.</TM_AM_AntimagicDamper.description>
+  <TM_AM_AnimaCompress.label>аніма-компрес</TM_AM_AnimaCompress.label>
+  <TM_AM_AnimaCompress.description>Заспокійливий компрес. Знімає магічне виснаження та перевантаження ефіру, даруючи легку благодать Аніми.</TM_AM_AnimaCompress.description>
+  <TM_AM_MiasmaPurifier.label>очисник міазм</TM_AM_MiasmaPurifier.label>
+  <TM_AM_MiasmaPurifier.description>Очисний еліксир, що знімає некротичний холод, жах Порожнечі та легку ефірну німоту.</TM_AM_MiasmaPurifier.description>
+</LanguageData>
