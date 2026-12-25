@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>RWoM: Aether Medicine</name>
+  <author>HUGINN (RWoM original author: Torann)</author>
+  <packageId>huginn.rwom.aethermedicine</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <modVersion>1.7.2.0</modVersion>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+    </li>
+    <li>
+      <packageId>Torann.ARimworldOfMagic</packageId>
+      <displayName>A RimWorld of Magic: Aetheric</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/3823345404</steamWorkshopUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>huginn.rwom.core</li>
+    <li>Torann.ARimworldOfMagic</li>
+    <li>huginn.rwom.aetherecology</li>
+  </loadAfter>
+  <description>[b]RWoM: Aether Medicine[/b] expands colony healthcare around the physical costs of magic (without duplicating base RWoM bionic/magical limbs or hearts):
+[list]
+[*][b]Aether Stabilization Pod (2x2)[/b]: fueled by Pure or Anima Mana Crystals, gently purges Arcane Weakness, Aether Overload, Necrotic Chill, Void Dread, and Aether Mute from nearby colonists.
+[*][b]Antimagic Damper Implant[/b]: a neural safeguard for non-gifted pawns that dampens harmful miasma, void dread, and overload outside vacuum zones.
+[*][b]Anima Compress &amp; Miasma Purifier[/b]: craftable field remedies. Automatically unlock an enhanced recipe using [i]Anima Fronds[/i] when [b]RWoM: Aether Ecology[/b] is installed.
+[/list]
+Languages: English, Russian.</description>
+</ModMetaData>

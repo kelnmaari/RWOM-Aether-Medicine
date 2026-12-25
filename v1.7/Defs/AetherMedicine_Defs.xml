@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_AM_StabilizationPod</defName>
+    <label>aether stabilization pod</label>
+    <description>A warm-stone and brass luminous basin fueled by Pure or Anima Mana Crystals. Gradually purges Arcane Weakness, Aether Overload, Necrotic Chill, Void Dread, and Aether Mute from friendly colonists within 2.9 tiles.</description>
+    <thingClass>TorannMagic.AetherMedicine.Building_StabilizationPod</thingClass>
+    <tickerType>Normal</tickerType>
+    <size>(2,2)</size>
+    <graphicData>
+      <texPath>Buildings/AetherMedicine/StabilizationPod</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(2.15,2.15)</drawSize>
+      <shadowData>
+        <volume>(1.6,0.4,1.6)</volume>
+      </shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <pathCost>35</pathCost>
+    <fillPercent>0.4</fillPercent>
+    <statBases>
+      <MaxHitPoints>260</MaxHitPoints>
+      <WorkToBuild>2400</WorkToBuild>
+      <Flammability>0.1</Flammability>
+      <Beauty>6</Beauty>
+    </statBases>
+    <costList>
+      <BlocksMarble>60</BlocksMarble>
+      <Steel>40</Steel>
+      <TM_ManaCrystal_Anima>2</TM_ManaCrystal_Anima>
+    </costList>
+    <designationCategory>TM_RWoM</designationCategory>
+    <specialDisplayRadius>2.9</specialDisplayRadius>
+    <comps>
+      <li Class="CompProperties_Refuelable">
+        <fuelConsumptionRate>0</fuelConsumptionRate>
+        <fuelCapacity>10</fuelCapacity>
+        <fuelFilter>
+          <thingDefs>
+            <li>TM_ManaCrystal_Pure</li>
+            <li>TM_ManaCrystal_Anima</li>
+          </thingDefs>
+        </fuelFilter>
+        <initialFuelPercent>0.5</initialFuelPercent>
+        <showAllowAutoRefuelToggle>true</showAllowAutoRefuelToggle>
+      </li>
+      <li Class="CompProperties_Glower">
+        <glowRadius>4</glowRadius>
+        <glowColor>(115,225,215,0)</glowColor>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="BodyPartBionicBase">
+    <defName>TM_AM_AntimagicDamper</defName>
+    <label>antimagic damper</label>
+    <description>An obsidian-and-silver neural implant that shields the mind and body from Necrotic Chill, Void Dread, and Aether Overload. Grants mild Antimagic Clarity to ordinary colonists even outside vacuum zones.</description>
+    <graphicData>
+      <texPath>Things/Item/AetherMedicine/AntimagicDamper</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>480</MarketValue>
+      <Mass>0.2</Mass>
+    </statBases>
+    <costList>
+      <Plasteel>15</Plasteel>
+      <TM_ManaCrystal_Void>2</TM_ManaCrystal_Void>
+      <TM_Manaweave>15</TM_Manaweave>
+    </costList>
+    <recipeMaker>
+      <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+      <workAmount>4500</workAmount>
+      <recipeUsers>
+        <li>TableMachining</li>
+        <li>FabricationBench</li>
+      </recipeUsers>
+      <skillRequirements>
+        <Crafting>6</Crafting>
+      </skillRequirements>
+    </recipeMaker>
+  </ThingDef>
+
+  <HediffDef ParentName="ImplantHediffBase">
+    <defName>TM_AM_AntimagicDamperHD</defName>
+    <label>antimagic damper</label>
+    <description>An installed antimagic damper mitigating Aether hazards and stabilizing non-gifted pawns.</description>
+    <hediffClass>TorannMagic.AetherMedicine.Hediff_AntimagicDamper</hediffClass>
+    <defaultLabelColor>(0.55, 0.78, 0.96)</defaultLabelColor>
+    <spawnThingOnRemoved>TM_AM_AntimagicDamper</spawnThingOnRemoved>
+  </HediffDef>
+
+  <RecipeDef ParentName="SurgeryInstallImplantBase">
+    <defName>TM_AM_InstallAntimagicDamper</defName>
+    <label>install antimagic damper</label>
+    <description>Install an antimagic damper in the brain.</description>
+    <jobString>Installing antimagic damper.</jobString>
+    <workAmount>2500</workAmount>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_AM_AntimagicDamper</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_AM_AntimagicDamper</li></thingDefs></fixedIngredientFilter>
+    <appliedOnFixedBodyParts><li>Brain</li></appliedOnFixedBodyParts>
+    <addsHediff>TM_AM_AntimagicDamperHD</addsHediff>
+  </RecipeDef>
+
+  <ThingDef ParentName="DrugPillBase">
+    <defName>TM_AM_AnimaCompress</defName>
+    <label>anima compress</label>
+    <description>A soothing linen compress infused with luminous Anima essence. Relieves Arcane Weakness and Aether Overload and grants gentle Anima Grace.</description>
+    <graphicData>
+      <texPath>Things/Item/AetherMedicine/AnimaCompress</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>28</MarketValue>
+      <Mass>0.05</Mass>
+      <WorkToMake>500</WorkToMake>
+    </statBases>
+    <ingestible>
+      <foodType>Processed</foodType>
+      <drugCategory>Medical</drugCategory>
+      <preferability>NeverForNutrition</preferability>
+      <baseIngestTicks>120</baseIngestTicks>
+      <outcomeDoers>
+        <li Class="TorannMagic.AetherMedicine.IngestionOutcomeDoer_AetherRemedy">
+          <cleansesOverload>true</cleansesOverload>
+          <cleansesMiasma>false</cleansesMiasma>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>1210</listOrder>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugPillBase">
+    <defName>TM_AM_MiasmaPurifier</defName>
+    <label>miasma purifier elixir</label>
+    <description>A cleansing amber-cyan tonic that flushes Necrotic Chill, Void Dread, and mild Aether Mute from the body.</description>
+    <graphicData>
+      <texPath>Things/Item/AetherMedicine/MiasmaPurifierVial</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <MarketValue>32</MarketValue>
+      <Mass>0.08</Mass>
+      <WorkToMake>600</WorkToMake>
+    </statBases>
+    <ingestible>
+      <foodType>Fluid</foodType>
+      <drugCategory>Medical</drugCategory>
+      <preferability>NeverForNutrition</preferability>
+      <baseIngestTicks>90</baseIngestTicks>
+      <outcomeDoers>
+        <li Class="TorannMagic.AetherMedicine.IngestionOutcomeDoer_AetherRemedy">
+          <cleansesOverload>false</cleansesOverload>
+          <cleansesMiasma>true</cleansesMiasma>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug">
+        <listOrder>1215</listOrder>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <RecipeDef>
+    <defName>TM_AM_MakeAnimaCompress</defName>
+    <label>craft anima compress</label>
+    <description>Craft soothing Anima compresses to ease Arcane Weakness and Overload.</description>
+    <jobString>Crafting anima compress.</jobString>
+    <workAmount>600</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>CraftingSpot</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineHerbal</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RawMagicyte</li>
+          </thingDefs>
+        </filter>
+        <count>5</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineHerbal</li>
+        <li>RawMagicyte</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <TM_AM_AnimaCompress>2</TM_AM_AnimaCompress>
+    </products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_AM_MakeMiasmaPurifier</defName>
+    <label>brew miasma purifier</label>
+    <description>Brew an elixir that flushes Necrotic Chill and Void Dread.</description>
+    <jobString>Brewing miasma purifier.</jobString>
+    <workAmount>700</workAmount>
+    <workSpeedStat>DrugSynthesisSpeed</workSpeedStat>
+    <recipeUsers>
+      <li>DrugLab</li>
+      <li>CraftingSpot</li>
+    </recipeUsers>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>MedicineHerbal</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>TM_ManaCrystal_Anima</li>
+            <li>TM_ManaCrystal_Pure</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>MedicineHerbal</li>
+        <li>TM_ManaCrystal_Anima</li>
+        <li>TM_ManaCrystal_Pure</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <products>
+      <TM_AM_MiasmaPurifier>2</TM_AM_MiasmaPurifier>
+    </products>
+  </RecipeDef>
+</Defs>

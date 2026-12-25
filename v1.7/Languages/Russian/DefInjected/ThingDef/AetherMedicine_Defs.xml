@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_StabilizationPod.label>эфирная купель стабилизации</TM_AM_StabilizationPod.label>
+  <TM_AM_StabilizationPod.description>Каменный бассейн, работающий на чистых кристаллах или кристаллах Анимы. Постепенно снимает магическое истощение, перегрузку эфира, некротический холод, ужас Бездны и немоту у союзников в радиусе 2.9 клеток.</TM_AM_StabilizationPod.description>
+  <TM_AM_AntimagicDamper.label>антимагический демпфер</TM_AM_AntimagicDamper.label>
+  <TM_AM_AntimagicDamper.description>Нейро-имплант, снижающий вред от некротической миазмы, ужаса Бездны и перегрузки. Даёт обычным пешкам мягкую антимагическую ясность вне вакуума.</TM_AM_AntimagicDamper.description>
+  <TM_AM_AnimaCompress.label>анима-компресс</TM_AM_AnimaCompress.label>
+  <TM_AM_AnimaCompress.description>Успокаивающий компресс. Снимает магическое истощение и перегрузку эфира, даруя лёгкую благодать Анимы.</TM_AM_AnimaCompress.description>
+  <TM_AM_MiasmaPurifier.label>очиститель миазмы</TM_AM_MiasmaPurifier.label>
+  <TM_AM_MiasmaPurifier.description>Очищающий эликсир, снимающий некротический холод, ужас Бездны и лёгкую эфирную немоту.</TM_AM_MiasmaPurifier.description>
+</LanguageData>
