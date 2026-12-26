@@ -2,5 +2,7 @@
 <loadFolders>
   <v1.7>
     <li>v1.7</li>
+    <li IfModActive="huginn.rwom.aetherecology">v1.7/EcologyCompat</li>
+    <li IfModActive="VanillaExpanded.VBrewE">v1.7/VBrewECompat</li>
   </v1.7>
 </loadFolders>

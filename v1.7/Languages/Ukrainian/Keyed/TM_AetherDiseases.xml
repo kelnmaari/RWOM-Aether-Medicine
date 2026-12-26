@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_Letter_Parasites>{0} заразився(лася) ефірними паразитами!</TM_AM_Letter_Parasites>
+  <TM_AM_Letter_WildInfection>{0} отримав(ла) ефірне зараження!</TM_AM_Letter_WildInfection>
+  <TM_AM_Letter_NecroticBlight>{0} захворів(ла) на некротичну хворобу!</TM_AM_Letter_NecroticBlight>
+  <TM_AM_Letter_VoidSickness>{0} захворів(ла) на порожнечну хворобу!</TM_AM_Letter_VoidSickness>
+  <TM_AM_Letter_Crystallosis>У {0} розвинувся арканний кристалоз!</TM_AM_Letter_Crystallosis>
+  <TM_AM_CleanAirRecovery>Відновлення в чистому повітрі (0-40%): {0}%</TM_AM_CleanAirRecovery>
+  <TM_AM_BalancedAetherRecovery>Відновлення в рівному ефірі (40-110%): {0}%</TM_AM_BalancedAetherRecovery>
+</LanguageData>

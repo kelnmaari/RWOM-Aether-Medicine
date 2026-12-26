@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_MakeAetherWine.label>エーテルワインを発酵</TM_AM_MakeAetherWine.label>
+  <TM_AM_MakeAetherWine.description>香り高いエーテルワインを醸造する。</TM_AM_MakeAetherWine.description>
+  <TM_AM_MakeAetherWine.jobString>エーテルワインを発酵中。</TM_AM_MakeAetherWine.jobString>
+  <TM_AM_MakeVoidGin.label>虚無ジンを蒸留</TM_AM_MakeVoidGin.label>
+  <TM_AM_MakeVoidGin.description>苦みのある虚無ジンを蒸留する。</TM_AM_MakeVoidGin.description>
+  <TM_AM_MakeVoidGin.jobString>虚無ジンを蒸留中。</TM_AM_MakeVoidGin.jobString>
+  <TM_AM_MakeAetherBrandy.label>エーテルブランデーを蒸留</TM_AM_MakeAetherBrandy.label>
+  <TM_AM_MakeAetherBrandy.description>高級なエーテルブランデーを蒸留する。</TM_AM_MakeAetherBrandy.description>
+  <TM_AM_MakeAetherBrandy.jobString>エーテルブランデーを蒸留中。</TM_AM_MakeAetherBrandy.jobString>
+  <TM_AM_MakeAstralDawnCocktail.label>アストラルドーンを調合</TM_AM_MakeAstralDawnCocktail.label>
+  <TM_AM_MakeAstralDawnCocktail.description>エーテルワインとアニマティーを混ぜる。</TM_AM_MakeAstralDawnCocktail.description>
+  <TM_AM_MakeAstralDawnCocktail.jobString>アストラルドーンを調合中。</TM_AM_MakeAstralDawnCocktail.jobString>
+</LanguageData>

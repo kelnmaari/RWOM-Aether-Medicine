@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_MakeAetherWine.label>сбродить эфирное вино</TM_AM_MakeAetherWine.label>
+  <TM_AM_MakeAetherWine.description>Сбродить ароматное эфирное вино.</TM_AM_MakeAetherWine.description>
+  <TM_AM_MakeAetherWine.jobString>Сбраживает эфирное вино.</TM_AM_MakeAetherWine.jobString>
+  <TM_AM_MakeVoidGin.label>перегнать пустотный джин</TM_AM_MakeVoidGin.label>
+  <TM_AM_MakeVoidGin.description>Перегнать крепкий пустотный джин.</TM_AM_MakeVoidGin.description>
+  <TM_AM_MakeVoidGin.jobString>Перегоняет пустотный джин.</TM_AM_MakeVoidGin.jobString>
+  <TM_AM_MakeAetherBrandy.label>перегнать эфирный бренди</TM_AM_MakeAetherBrandy.label>
+  <TM_AM_MakeAetherBrandy.description>Перегнать роскошный эфирный бренди.</TM_AM_MakeAetherBrandy.description>
+  <TM_AM_MakeAetherBrandy.jobString>Перегоняет эфирный бренди.</TM_AM_MakeAetherBrandy.jobString>
+  <TM_AM_MakeAstralDawnCocktail.label>смешать «Астральный рассвет»</TM_AM_MakeAstralDawnCocktail.label>
+  <TM_AM_MakeAstralDawnCocktail.description>Смешать коктейль из эфирного вина и чая анимы.</TM_AM_MakeAstralDawnCocktail.description>
+  <TM_AM_MakeAstralDawnCocktail.jobString>Смешивает «Астральный рассвет».</TM_AM_MakeAstralDawnCocktail.jobString>
+</LanguageData>

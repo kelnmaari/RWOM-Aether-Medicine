@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_AetherParasites.label>以太寄生虫</TM_AM_AetherParasites.label>
+  <TM_AM_AetherParasites.description>寄生在能量经络中的微型寄生虫。持续吸取魔力（非施法者则疲劳），浓度超过50%时每25%递增疼痛。可用虚空驱虫剂或在0-40%以太中停留24小时治愈，并获得15天免疫。</TM_AM_AetherParasites.description>
+  <TM_AM_AetherParasitesImmunity.label>以太寄生虫免疫</TM_AM_AetherParasitesImmunity.label>
+  <TM_AM_AetherParasitesImmunity.description>治愈以太寄生虫后的15天临时抵抗力。</TM_AM_AetherParasitesImmunity.description>
+  <TM_AM_WildAetherInfection.label>狂野以太感染</TM_AM_WildAetherInfection.label>
+  <TM_AM_WildAetherInfection.description>在狂野以太（50%+）中暴露超过6小时引起的神经能量紊乱。可用琥珀稳定剂治愈或等待免疫。</TM_AM_WildAetherInfection.description>
+  <TM_AM_NecroticBlight.label>坏死枯萎症</TM_AM_NecroticBlight.label>
+  <TM_AM_NecroticBlight.description>在浓重坏死瘴气（45%+）中停留超过8小时所致。可用光叶浸剂治愈或卧床治疗。</TM_AM_NecroticBlight.description>
+  <TM_AM_VoidSickness.label>虚空病</TM_AM_VoidSickness.label>
+  <TM_AM_VoidSickness.description>由虚空雾气（50%+ 6小时）或以太真空（&lt;15% 12小时）引发。可用以太潮汐补剂或在40-110%以太中恢复24小时。</TM_AM_VoidSickness.description>
+  <TM_AM_ArcaneCrystallosis.label>奥术结晶症</TM_AM_ArcaneCrystallosis.label>
+  <TM_AM_ArcaneCrystallosis.description>以太过载或浓度超过220%导致魔力经络中形成结晶沉积。可用晶体溶剂迅速溶解。</TM_AM_ArcaneCrystallosis.description>
+  <TM_AM_AetherProphylaxis.label>以太预防</TM_AM_AetherProphylaxis.label>
+  <TM_AM_AetherProphylaxis.description>草药或酒精饮品带来的防护效果，减缓所有以太疾病的暴露积累。</TM_AM_AetherProphylaxis.description>
+  <TM_AM_AnimaCalmHD.label>阿尼玛宁神</TM_AM_AnimaCalmHD.label>
+  <TM_AM_AnimaCalmHD.description>阿尼玛茶与香草带来的舒缓暖意，略微提升心情与休息恢复。</TM_AM_AnimaCalmHD.description>
+</LanguageData>

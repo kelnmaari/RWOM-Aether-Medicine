@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_AetherParasites.label>eter parazitleri</TM_AM_AetherParasites.label>
+  <TM_AM_AetherParasites.description>Mana emen ve %50 üzeri eterde %25'lik adımlarla acıyı artıran parazitler. İlaçla veya 24 saat düşük eterde (%0-40) iyileşir, 15 gün bağışıklık verir.</TM_AM_AetherParasites.description>
+  <TM_AM_AetherParasitesImmunity.label>eter paraziti bağışıklığı</TM_AM_AetherParasitesImmunity.label>
+  <TM_AM_AetherParasitesImmunity.description>Eter parazitlerinden iyileştikten sonra 15 gün geçici koruma.</TM_AM_AetherParasitesImmunity.description>
+  <TM_AM_WildAetherInfection.label>vahşi eter enfeksiyonu</TM_AM_WildAetherInfection.label>
+  <TM_AM_WildAetherInfection.description>Vahşi dalgada (%50+) 6 saatten fazla kalmaktan doğan düzensiz enerji. Kehribar dengeleyici veya bağışıklıkla iyileşir.</TM_AM_WildAetherInfection.description>
+  <TM_AM_NecroticBlight.label>nekrotik çürüklük</TM_AM_NecroticBlight.label>
+  <TM_AM_NecroticBlight.description>Yoğun nekrotik miyazmada (%45+) 8 saatten fazla kalmaktan doğar. Işıkyaprak demlemesiyle iyileşir.</TM_AM_NecroticBlight.description>
+  <TM_AM_VoidSickness.label>boşluk hastalığı</TM_AM_VoidSickness.label>
+  <TM_AM_VoidSickness.description>Boşluk sisi (%50+ 6 sa) veya vakumdan (&lt;%15 12 sa) doğar. Tonikle veya dengeli eterde (%40-110) 24 saatte geçer.</TM_AM_VoidSickness.description>
+  <TM_AM_ArcaneCrystallosis.label>arkaik kristalloz</TM_AM_ArcaneCrystallosis.label>
+  <TM_AM_ArcaneCrystallosis.description>Aşırı yüklenme veya %220 üzeri eterden kaynaklanan kristal birikintileri. Kristal çözücüyle eritilir.</TM_AM_ArcaneCrystallosis.description>
+  <TM_AM_AetherProphylaxis.label>eter koruması</TM_AM_AetherProphylaxis.label>
+  <TM_AM_AetherProphylaxis.description>Tüm eter hastalıklarına karşı maruziyet birikimini yavaşlatan bitkisel koruma.</TM_AM_AetherProphylaxis.description>
+  <TM_AM_AnimaCalmHD.label>anima huzuru</TM_AM_AnimaCalmHD.label>
+  <TM_AM_AnimaCalmHD.description>Anima çayı ve otlardan gelen rahatlatıcı sıcaklık.</TM_AM_AnimaCalmHD.description>
+</LanguageData>

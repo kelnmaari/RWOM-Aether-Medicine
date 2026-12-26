@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- When RWoM: Aether Ecology is active, switch all curative potions and herbal relaxants
+       from Luciferium / vanilla herbs to the dedicated Ecology botanical reagents. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeVoidVermifuge"]/ingredients</xpath>
+    <value><ingredients>
+      <li><filter><thingDefs><li>TM_AE_VoidPod</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>5</count></li>
+    </ingredients></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeVoidVermifuge"]/fixedIngredientFilter</xpath>
+    <value><fixedIngredientFilter><thingDefs><li>TM_AE_VoidPod</li><li>RawMagicyte</li></thingDefs></fixedIngredientFilter></value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeAmberStabilizer"]/ingredients</xpath>
+    <value><ingredients>
+      <li><filter><thingDefs><li>TM_AE_AmberBerry</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>5</count></li>
+    </ingredients></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeAmberStabilizer"]/fixedIngredientFilter</xpath>
+    <value><fixedIngredientFilter><thingDefs><li>TM_AE_AmberBerry</li><li>RawMagicyte</li></thingDefs></fixedIngredientFilter></value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeLightleafInfusion"]/ingredients</xpath>
+    <value><ingredients>
+      <li><filter><thingDefs><li>TM_AE_LightleafBud</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>5</count></li>
+    </ingredients></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeLightleafInfusion"]/fixedIngredientFilter</xpath>
+    <value><fixedIngredientFilter><thingDefs><li>TM_AE_LightleafBud</li><li>RawMagicyte</li></thingDefs></fixedIngredientFilter></value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeAetherTideTonic"]/ingredients</xpath>
+    <value><ingredients>
+      <li><filter><thingDefs><li>TM_AE_QuicksilverDew</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>5</count></li>
+    </ingredients></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeAetherTideTonic"]/fixedIngredientFilter</xpath>
+    <value><fixedIngredientFilter><thingDefs><li>TM_AE_QuicksilverDew</li><li>RawMagicyte</li></thingDefs></fixedIngredientFilter></value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeCrystalSolvent"]/ingredients</xpath>
+    <value><ingredients>
+      <li><filter><thingDefs><li>TM_AE_SolventResin</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>5</count></li>
+    </ingredients></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeCrystalSolvent"]/fixedIngredientFilter</xpath>
+    <value><fixedIngredientFilter><thingDefs><li>TM_AE_SolventResin</li><li>RawMagicyte</li></thingDefs></fixedIngredientFilter></value>
+  </Operation>
+
+  <!-- Relaxants / drinks -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeAnimaTea"]/ingredients</xpath>
+    <value><ingredients>
+      <li><filter><thingDefs><li>TM_AE_LightleafBud</li></thingDefs></filter><count>2</count></li>
+      <li><filter><thingDefs><li>TM_AE_AnimaFrond</li></thingDefs></filter><count>2</count></li>
+    </ingredients></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeAnimaTea"]/fixedIngredientFilter</xpath>
+    <value><fixedIngredientFilter><thingDefs><li>TM_AE_LightleafBud</li><li>TM_AE_AnimaFrond</li></thingDefs></fixedIngredientFilter></value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeSparkJoint"]/ingredients</xpath>
+    <value><ingredients>
+      <li><filter><thingDefs><li>TM_AE_AnimaFrond</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>2</count></li>
+    </ingredients></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeSparkJoint"]/fixedIngredientFilter</xpath>
+    <value><fixedIngredientFilter><thingDefs><li>TM_AE_AnimaFrond</li><li>RawMagicyte</li></thingDefs></fixedIngredientFilter></value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeVoidBitters"]/ingredients</xpath>
+    <value><ingredients>
+      <li><filter><thingDefs><li>TM_AE_VoidPod</li></thingDefs></filter><count>3</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>3</count></li>
+    </ingredients></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeVoidBitters"]/fixedIngredientFilter</xpath>
+    <value><fixedIngredientFilter><thingDefs><li>TM_AE_VoidPod</li><li>RawMagicyte</li></thingDefs></fixedIngredientFilter></value>
+  </Operation>
+
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeAetherAle"]/ingredients</xpath>
+    <value><ingredients>
+      <li><filter><thingDefs><li>TM_AE_AmberBerry</li></thingDefs></filter><count>5</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>3</count></li>
+    </ingredients></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/RecipeDef[defName="TM_AM_MakeAetherAle"]/fixedIngredientFilter</xpath>
+    <value><fixedIngredientFilter><thingDefs><li>TM_AE_AmberBerry</li><li>RawMagicyte</li></thingDefs></fixedIngredientFilter></value>
+  </Operation>
+</Patch>

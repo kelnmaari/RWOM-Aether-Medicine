@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_AetherParasites.label>エーテル寄生虫</TM_AM_AetherParasites.label>
+  <TM_AM_AetherParasites.description>魔力経路に棲みつく寄生虫。魔力を奪い、濃度50%超では25%ごとに痛みが悪化します。駆虫薬または0-40%エーテルで24時間過ごすことで治癒し、15日間の免疫を得ます。</TM_AM_AetherParasites.description>
+  <TM_AM_AetherParasitesImmunity.label>エーテル寄生虫免疫</TM_AM_AetherParasitesImmunity.label>
+  <TM_AM_AetherParasitesImmunity.description>エーテル寄生虫から回復後15日間の再感染防止効果。</TM_AM_AetherParasitesImmunity.description>
+  <TM_AM_WildAetherInfection.label>野生エーテル感染</TM_AM_WildAetherInfection.label>
+  <TM_AM_WildAetherInfection.description>野生サージ（50%以上）に6時間以上晒されて発症。琥珀の安定薬または免疫で治癒します。</TM_AM_WildAetherInfection.description>
+  <TM_AM_NecroticBlight.label>壊死枯れ病</TM_AM_NecroticBlight.label>
+  <TM_AM_NecroticBlight.description>壊死の瘴気（45%以上）に8時間以上晒されて発症。光葉の煎じ薬または看護で治癒します。</TM_AM_NecroticBlight.description>
+  <TM_AM_VoidSickness.label>虚無病</TM_AM_VoidSickness.label>
+  <TM_AM_VoidSickness.description>虚無の霧（50%以上6時間）または真空（15%未満12時間）で発症。トニックまたは40-110%エーテル24時間で回復します。</TM_AM_VoidSickness.description>
+  <TM_AM_ArcaneCrystallosis.label>秘術結晶症</TM_AM_ArcaneCrystallosis.label>
+  <TM_AM_ArcaneCrystallosis.description>過負荷や220%超のエーテルで魔力経路に結晶が沈着する病。結晶溶解液で速やかに溶かせます。</TM_AM_ArcaneCrystallosis.description>
+  <TM_AM_AetherProphylaxis.label>エーテル予防</TM_AM_AetherProphylaxis.label>
+  <TM_AM_AetherProphylaxis.description>薬草茶や酒による保護効果。すべてのエーテル病の進行を遅らせます。</TM_AM_AetherProphylaxis.description>
+  <TM_AM_AnimaCalmHD.label>アニマの安らぎ</TM_AM_AnimaCalmHD.label>
+  <TM_AM_AnimaCalmHD.description>アニマティーと薬草による穏やかな温もり。気分と休息をわずかに改善します。</TM_AM_AnimaCalmHD.description>
+</LanguageData>

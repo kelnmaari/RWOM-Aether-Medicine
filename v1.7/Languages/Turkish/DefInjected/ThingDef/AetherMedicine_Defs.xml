@@ -8,4 +8,22 @@
   <TM_AM_AnimaCompress.description>Yatıştırıcı kompres. Hafif Anima Lütfu verirken büyülü bitkinliği ve Eter aşırı yüklenmesini giderir.</TM_AM_AnimaCompress.description>
   <TM_AM_MiasmaPurifier.label>miazma arındırıcısı</TM_AM_MiasmaPurifier.label>
   <TM_AM_MiasmaPurifier.description>Nekrotik soğuğu, Hiçlik dehşetini ve hafif Eter susturulmasını gideren arındırıcı iksir.</TM_AM_MiasmaPurifier.description>
+  <TM_AM_VoidVermifuge.label>boşluk parazit ilacı</TM_AM_VoidVermifuge.label>
+  <TM_AM_VoidVermifuge.description>Eter parazitlerini temizleyen ve 15 gün bağışıklık kazandıran acı mor iksir.</TM_AM_VoidVermifuge.description>
+  <TM_AM_AmberStabilizer.label>kehribar dengeleyici</TM_AM_AmberStabilizer.label>
+  <TM_AM_AmberStabilizer.description>Vahşi eter enfeksiyonunu iyileştiren sıcak altın tonik.</TM_AM_AmberStabilizer.description>
+  <TM_AM_LightleafInfusion.label>ışıkyaprak demlemesi</TM_AM_LightleafInfusion.label>
+  <TM_AM_LightleafInfusion.description>Nekrotik çürüklüğü vücuttan temizleyen zümrüt şifalı içecek.</TM_AM_LightleafInfusion.description>
+  <TM_AM_AetherTideTonic.label>eter gelgit toniği</TM_AM_AetherTideTonic.label>
+  <TM_AM_AetherTideTonic.description>Mana yenileyen ve boşluk hastalığını iyileştiren gümüş-mavi tonik.</TM_AM_AetherTideTonic.description>
+  <TM_AM_CrystalSolvent.label>kristal çözücü</TM_AM_CrystalSolvent.label>
+  <TM_AM_CrystalSolvent.description>Arkaik kristalloz birikintilerini çözen keskin altın-turkuaz çözücü.</TM_AM_CrystalSolvent.description>
+  <TM_AM_AnimaTea.label>anima çayı</TM_AM_AnimaTea.label>
+  <TM_AM_AnimaTea.description>Ruh halini yükselten ve 12 saat eter koruması (%45) sağlayan yatıştırıcı bitki çayı.</TM_AM_AnimaTea.description>
+  <TM_AM_SparkJoint.label>kıvılcım sarması</TM_AM_SparkJoint.label>
+  <TM_AM_SparkJoint.description>Büyülü taşlı aromatik ot sarması. Mana yeniler ve 12 saat koruma (%45) sağlar.</TM_AM_SparkJoint.description>
+  <TM_AM_VoidBitters.label>boşluk acı iksiri</TM_AM_VoidBitters.label>
+  <TM_AM_VoidBitters.description>Stresi azaltan ve 24 saat eter koruması (%60) sağlayan sert bitkisel tentür.</TM_AM_VoidBitters.description>
+  <TM_AM_AetherAle.label>eter birası</TM_AM_AetherAle.label>
+  <TM_AM_AetherAle.description>Köpüklü, hafifçe parlayan ve 12 saat eter koruması (%40) veren bitkisel bira.</TM_AM_AetherAle.description>
 </LanguageData>

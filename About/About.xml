@@ -6,7 +6,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.7.2.0</modVersion>
+  <modVersion>1.7.2.1</modVersion>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
@@ -24,12 +24,16 @@
     <li>huginn.rwom.core</li>
     <li>Torann.ARimworldOfMagic</li>
     <li>huginn.rwom.aetherecology</li>
+    <li>VanillaExpanded.VBrewE</li>
   </loadAfter>
-  <description>[b]RWoM: Aether Medicine[/b] expands colony healthcare around the physical costs of magic (without duplicating base RWoM bionic/magical limbs or hearts):
+  <description>[b]RWoM: Aether Medicine[/b] expands colony healthcare around the physical and magical costs of Aether Flow (without duplicating base RWoM bionic/magical limbs or hearts):
 [list]
-[*][b]Aether Stabilization Pod (2x2)[/b]: fueled by Pure or Anima Mana Crystals, gently purges Arcane Weakness, Aether Overload, Necrotic Chill, Void Dread, and Aether Mute from nearby colonists.
-[*][b]Antimagic Damper Implant[/b]: a neural safeguard for non-gifted pawns that dampens harmful miasma, void dread, and overload outside vacuum zones.
-[*][b]Anima Compress &amp; Miasma Purifier[/b]: craftable field remedies. Automatically unlock an enhanced recipe using [i]Anima Fronds[/i] when [b]RWoM: Aether Ecology[/b] is installed.
+[*][b]5 Magical Diseases[/b]: [i]Aether Parasites[/i] (mana drain, pain scales in +25% density steps above 50%, random incident or &gt;180% exposure; heals after 24h in 0-40% Aether with [b]15-day immunity[/b]), [i]Wild Aether Infection[/i], [i]Necrotic Blight[/i], [i]Void Sickness[/i], and [i]Arcane Crystallosis[/i].
+[*][b]5 Curative Potions &amp; Automatic Self-Treatment[/b]: [i]Void Vermifuge[/i], [i]Amber Stabilizer[/i], [i]Lightleaf Infusion[/i], [i]Aether Tide Tonic[/i], and [i]Crystal Solvent[/i]. Afflicted colonists automatically drink matching unforbidden remedies from storage.
+[*][b]Herbal Relaxants &amp; Drinks[/b]: [i]Anima Tea[/i], [i]Spark Joint[/i], [i]Void Bitters[/i], and [i]Aether Ale[/i] — all grant short-term [b]Aether Prophylaxis[/b] slowing disease exposure buildup.
+[*][b]Dual Recipe Synergy[/b]: uses Luciferium and vanilla herbs standalone, or switches cleanly to dedicated medicinal crops when [b]RWoM: Aether Ecology[/b] is active.
+[*][b]Optional Vanilla Brewing Expanded Support[/b]: unlocks [i]Aether Wine[/i], [i]Void Gin[/i], [i]Aether Brandy[/i], and [i]Astral Dawn Cocktail[/i] with stronger prophylaxis and bar recipes.
+[*][b]Stabilization Pod (2x2), Antimagic Damper, Anima Compress &amp; Miasma Purifier[/b]: cleanse existing Aether Flow conditions and safeguard non-gifted pawns.
 [/list]
-Languages: English, Russian.</description>
+Languages: Chinese (Simplified), English, Japanese, Portuguese, Portuguese (Brazilian), Russian, Spanish, Turkish, Ukrainian.</description>
 </ModMetaData>

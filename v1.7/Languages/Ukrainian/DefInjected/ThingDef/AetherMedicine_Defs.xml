@@ -8,4 +8,22 @@
   <TM_AM_AnimaCompress.description>Заспокійливий компрес. Знімає магічне виснаження та перевантаження ефіру, даруючи легку благодать Аніми.</TM_AM_AnimaCompress.description>
   <TM_AM_MiasmaPurifier.label>очисник міазм</TM_AM_MiasmaPurifier.label>
   <TM_AM_MiasmaPurifier.description>Очисний еліксир, що знімає некротичний холод, жах Порожнечі та легку ефірну німоту.</TM_AM_MiasmaPurifier.description>
+  <TM_AM_VoidVermifuge.label>порожнечний верміфуг</TM_AM_VoidVermifuge.label>
+  <TM_AM_VoidVermifuge.description>Гіркий фіолетовий еліксир, що виганяє ефірних паразитів і дає 15 днів імунітету.</TM_AM_VoidVermifuge.description>
+  <TM_AM_AmberStabilizer.label>бурштиновий стабілізатор</TM_AM_AmberStabilizer.label>
+  <TM_AM_AmberStabilizer.description>Теплий золотистий тонік, що лікує ефірне зараження.</TM_AM_AmberStabilizer.description>
+  <TM_AM_LightleafInfusion.label>настій світлолиста</TM_AM_LightleafInfusion.label>
+  <TM_AM_LightleafInfusion.description>Смарагдовий відвар, що очищує організм від некротичної хвороби.</TM_AM_LightleafInfusion.description>
+  <TM_AM_AetherTideTonic.label>тонік ефірного припливу</TM_AM_AetherTideTonic.label>
+  <TM_AM_AetherTideTonic.description>Сріблясто-блакитний тонік, що відновлює ману та лікує порожнечну хворобу.</TM_AM_AetherTideTonic.description>
+  <TM_AM_CrystalSolvent.label>розчинник кристалів</TM_AM_CrystalSolvent.label>
+  <TM_AM_CrystalSolvent.description>Золотисто-бірюзовий розчин, що розчиняє відкладення арканного кристалозу.</TM_AM_CrystalSolvent.description>
+  <TM_AM_AnimaTea.label>чай аніми</TM_AM_AnimaTea.label>
+  <TM_AM_AnimaTea.description>Заспокійливий смарагдовий трав'яний чай із 12 годинами профілактики ефірних хвороб (45%).</TM_AM_AnimaTea.description>
+  <TM_AM_SparkJoint.label>іскриста самокрутка</TM_AM_SparkJoint.label>
+  <TM_AM_SparkJoint.description>Ароматна трав'яна самокрутка з магіцитом. Розслабляє, відновлює трохи мани й дає 12 годин профілактики (45%).</TM_AM_SparkJoint.description>
+  <TM_AM_VoidBitters.label>порожнечна гірка настоянка</TM_AM_VoidBitters.label>
+  <TM_AM_VoidBitters.description>Міцна фіолетова трав'яна настоянка. Знімає стрес і дає 24 години профілактики (60%).</TM_AM_VoidBitters.description>
+  <TM_AM_AetherAle.label>ефірний ель</TM_AM_AetherAle.label>
+  <TM_AM_AetherAle.description>Пінистий світлий трав'яний ель із 12 годинами профілактики ефірних хвороб (40%).</TM_AM_AetherAle.description>
 </LanguageData>

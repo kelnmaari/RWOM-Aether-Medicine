@@ -8,4 +8,22 @@
   <TM_AM_AnimaCompress.description>Успокаивающий компресс. Снимает магическое истощение и перегрузку эфира, даруя лёгкую благодать Анимы.</TM_AM_AnimaCompress.description>
   <TM_AM_MiasmaPurifier.label>очиститель миазмы</TM_AM_MiasmaPurifier.label>
   <TM_AM_MiasmaPurifier.description>Очищающий эликсир, снимающий некротический холод, ужас Бездны и лёгкую эфирную немоту.</TM_AM_MiasmaPurifier.description>
+  <TM_AM_VoidVermifuge.label>пустотный вермифуг</TM_AM_VoidVermifuge.label>
+  <TM_AM_VoidVermifuge.description>Горький фиолетовый эликсир, изгоняющий эфирных паразитов и дающий 15 дней иммунитета.</TM_AM_VoidVermifuge.description>
+  <TM_AM_AmberStabilizer.label>янтарный стабилизатор</TM_AM_AmberStabilizer.label>
+  <TM_AM_AmberStabilizer.description>Тёплый золотистый тоник, успокаивающий и исцеляющий эфирное заражение.</TM_AM_AmberStabilizer.description>
+  <TM_AM_LightleafInfusion.label>настой светлолиста</TM_AM_LightleafInfusion.label>
+  <TM_AM_LightleafInfusion.description>Изумрудный целебный отвар, очищающий организм от некротической хвори.</TM_AM_LightleafInfusion.description>
+  <TM_AM_AetherTideTonic.label>тоник эфирного прилива</TM_AM_AetherTideTonic.label>
+  <TM_AM_AetherTideTonic.description>Мерцающий серебристо-голубой тоник, восстанавливающий ману и исцеляющий пустотную болезнь.</TM_AM_AetherTideTonic.description>
+  <TM_AM_CrystalSolvent.label>растворитель кристаллов</TM_AM_CrystalSolvent.label>
+  <TM_AM_CrystalSolvent.description>Едкий золотисто-бирюзовый раствор, растворяющий отложения арканного кристаллоза.</TM_AM_CrystalSolvent.description>
+  <TM_AM_AnimaTea.label>чай анимы</TM_AM_AnimaTea.label>
+  <TM_AM_AnimaTea.description>Успокаивающий изумрудный травяной чай: поднимает настроение, снимает усталость и даёт 12 часов профилактики эфирных болезней (45%).</TM_AM_AnimaTea.description>
+  <TM_AM_SparkJoint.label>искрящаяся самокрутка</TM_AM_SparkJoint.label>
+  <TM_AM_SparkJoint.description>Ароматная травяная самокрутка с щепоткой магицита. Расслабляет, возвращает немного маны и даёт 12 часов профилактики (45%).</TM_AM_SparkJoint.description>
+  <TM_AM_VoidBitters.label>пустотная горькая настойка</TM_AM_VoidBitters.label>
+  <TM_AM_VoidBitters.description>Крепкая фиолетовая травяная настойка. Снимает стресс и даёт 24 часа профилактики эфирных болезней (60%).</TM_AM_VoidBitters.description>
+  <TM_AM_AetherAle.label>эфирный эль</TM_AM_AetherAle.label>
+  <TM_AM_AetherAle.description>Пенистый слабосветящийся травяной эль. Поднимает дух и даёт 12 часов профилактики эфирных болезней (40%).</TM_AM_AetherAle.description>
 </LanguageData>

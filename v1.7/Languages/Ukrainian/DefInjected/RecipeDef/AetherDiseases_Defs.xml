@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_MakeVoidVermifuge.label>зварити порожнечний верміфуг</TM_AM_MakeVoidVermifuge.label>
+  <TM_AM_MakeVoidVermifuge.description>Зварити порожнечний верміфуг проти ефірних паразитів.</TM_AM_MakeVoidVermifuge.description>
+  <TM_AM_MakeVoidVermifuge.jobString>Варить порожнечний верміфуг.</TM_AM_MakeVoidVermifuge.jobString>
+  <TM_AM_MakeAmberStabilizer.label>зварити бурштиновий стабілізатор</TM_AM_MakeAmberStabilizer.label>
+  <TM_AM_MakeAmberStabilizer.description>Зварити бурштиновий стабілізатор проти ефірного зараження.</TM_AM_MakeAmberStabilizer.description>
+  <TM_AM_MakeAmberStabilizer.jobString>Варить бурштиновий стабілізатор.</TM_AM_MakeAmberStabilizer.jobString>
+  <TM_AM_MakeLightleafInfusion.label>зварити настій світлолиста</TM_AM_MakeLightleafInfusion.label>
+  <TM_AM_MakeLightleafInfusion.description>Зварити настій світлолиста проти некротичної хвороби.</TM_AM_MakeLightleafInfusion.description>
+  <TM_AM_MakeLightleafInfusion.jobString>Варить настій світлолиста.</TM_AM_MakeLightleafInfusion.jobString>
+  <TM_AM_MakeAetherTideTonic.label>зварити тонік ефірного припливу</TM_AM_MakeAetherTideTonic.label>
+  <TM_AM_MakeAetherTideTonic.description>Зварити тонік ефірного припливу проти порожнечної хвороби.</TM_AM_MakeAetherTideTonic.description>
+  <TM_AM_MakeAetherTideTonic.jobString>Варить тонік ефірного припливу.</TM_AM_MakeAetherTideTonic.jobString>
+  <TM_AM_MakeCrystalSolvent.label>зварити розчинник кристалів</TM_AM_MakeCrystalSolvent.label>
+  <TM_AM_MakeCrystalSolvent.description>Зварити розчинник кристалів проти арканного кристалозу.</TM_AM_MakeCrystalSolvent.description>
+  <TM_AM_MakeCrystalSolvent.jobString>Варить розчинник кристалів.</TM_AM_MakeCrystalSolvent.jobString>
+  <TM_AM_MakeAnimaTea.label>заварити чай аніми</TM_AM_MakeAnimaTea.label>
+  <TM_AM_MakeAnimaTea.description>Заварити заспокійливий чай аніми.</TM_AM_MakeAnimaTea.description>
+  <TM_AM_MakeAnimaTea.jobString>Заварює чай аніми.</TM_AM_MakeAnimaTea.jobString>
+  <TM_AM_MakeSparkJoint.label>скрутити іскристі самокрутки</TM_AM_MakeSparkJoint.label>
+  <TM_AM_MakeSparkJoint.description>Скрутити розслаблюючі самокрутки з магіцитом.</TM_AM_MakeSparkJoint.description>
+  <TM_AM_MakeSparkJoint.jobString>Скручує іскристі самокрутки.</TM_AM_MakeSparkJoint.jobString>
+  <TM_AM_MakeVoidBitters.label>приготувати порожнечну настоянку</TM_AM_MakeVoidBitters.label>
+  <TM_AM_MakeVoidBitters.description>Приготувати гірку настоянку на 24 години профілактики.</TM_AM_MakeVoidBitters.description>
+  <TM_AM_MakeVoidBitters.jobString>Готує порожнечну настоянку.</TM_AM_MakeVoidBitters.jobString>
+  <TM_AM_MakeAetherAle.label>зварити ефірний ель</TM_AM_MakeAetherAle.label>
+  <TM_AM_MakeAetherAle.description>Зварити пінистий ефірний ель.</TM_AM_MakeAetherAle.description>
+  <TM_AM_MakeAetherAle.jobString>Варить ефірний ель.</TM_AM_MakeAetherAle.jobString>
+</LanguageData>

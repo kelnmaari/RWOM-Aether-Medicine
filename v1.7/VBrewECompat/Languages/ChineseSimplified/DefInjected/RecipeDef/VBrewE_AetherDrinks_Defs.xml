@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_MakeAetherWine.label>酿造以太葡萄酒</TM_AM_MakeAetherWine.label>
+  <TM_AM_MakeAetherWine.description>发酵芳香的以太葡萄酒。</TM_AM_MakeAetherWine.description>
+  <TM_AM_MakeAetherWine.jobString>正在酿造以太葡萄酒。</TM_AM_MakeAetherWine.jobString>
+  <TM_AM_MakeVoidGin.label>蒸馏虚空金酒</TM_AM_MakeVoidGin.label>
+  <TM_AM_MakeVoidGin.description>蒸馏苦香的虚空金酒。</TM_AM_MakeVoidGin.description>
+  <TM_AM_MakeVoidGin.jobString>正在蒸馏虚空金酒。</TM_AM_MakeVoidGin.jobString>
+  <TM_AM_MakeAetherBrandy.label>蒸馏以太白兰地</TM_AM_MakeAetherBrandy.label>
+  <TM_AM_MakeAetherBrandy.description>蒸馏奢华的以太白兰地。</TM_AM_MakeAetherBrandy.description>
+  <TM_AM_MakeAetherBrandy.jobString>正在蒸馏以太白兰地。</TM_AM_MakeAetherBrandy.jobString>
+  <TM_AM_MakeAstralDawnCocktail.label>调制星界黎明鸡尾酒</TM_AM_MakeAstralDawnCocktail.label>
+  <TM_AM_MakeAstralDawnCocktail.description>用以太葡萄酒与阿尼玛茶调制鸡尾酒。</TM_AM_MakeAstralDawnCocktail.description>
+  <TM_AM_MakeAstralDawnCocktail.jobString>正在调制星界黎明鸡尾酒。</TM_AM_MakeAstralDawnCocktail.jobString>
+</LanguageData>

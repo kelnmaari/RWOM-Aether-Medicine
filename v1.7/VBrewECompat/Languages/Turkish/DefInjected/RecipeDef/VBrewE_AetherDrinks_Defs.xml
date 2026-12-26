@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_MakeAetherWine.label>eter şarabı fermente et</TM_AM_MakeAetherWine.label>
+  <TM_AM_MakeAetherWine.description>Aromatik eter şarabı fermente et.</TM_AM_MakeAetherWine.description>
+  <TM_AM_MakeAetherWine.jobString>Eter şarabı fermente ediliyor.</TM_AM_MakeAetherWine.jobString>
+  <TM_AM_MakeVoidGin.label>boşluk cini damıt</TM_AM_MakeVoidGin.label>
+  <TM_AM_MakeVoidGin.description>Keskin boşluk cini damıt.</TM_AM_MakeVoidGin.description>
+  <TM_AM_MakeVoidGin.jobString>Boşluk cini damıtılıyor.</TM_AM_MakeVoidGin.jobString>
+  <TM_AM_MakeAetherBrandy.label>eter brendisi damıt</TM_AM_MakeAetherBrandy.label>
+  <TM_AM_MakeAetherBrandy.description>Lüks eter brendisi damıt.</TM_AM_MakeAetherBrandy.description>
+  <TM_AM_MakeAetherBrandy.jobString>Eter brendisi damıtılıyor.</TM_AM_MakeAetherBrandy.jobString>
+  <TM_AM_MakeAstralDawnCocktail.label>astral şafak karıştır</TM_AM_MakeAstralDawnCocktail.label>
+  <TM_AM_MakeAstralDawnCocktail.description>Eter şarabı ve anima çayını karıştır.</TM_AM_MakeAstralDawnCocktail.description>
+  <TM_AM_MakeAstralDawnCocktail.jobString>Astral şafak karıştırılıyor.</TM_AM_MakeAstralDawnCocktail.jobString>
+</LanguageData>

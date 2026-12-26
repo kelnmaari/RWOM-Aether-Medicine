@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_AetherParasites.label>parasitas de éter</TM_AM_AetherParasites.label>
+  <TM_AM_AetherParasites.description>Parasitas que drenam mana e aumentam a dor em passos de 25% acima de 50% de éter. Curados com vermífugo ou 24h em éter fraco (0-40%), dando 15 dias de imunidade.</TM_AM_AetherParasites.description>
+  <TM_AM_AetherParasitesImmunity.label>imunidade a parasitas de éter</TM_AM_AetherParasitesImmunity.label>
+  <TM_AM_AetherParasitesImmunity.description>Resistência temporária de 15 dias após curar parasitas de éter.</TM_AM_AetherParasitesImmunity.description>
+  <TM_AM_WildAetherInfection.label>infeção de éter selvagem</TM_AM_WildAetherInfection.label>
+  <TM_AM_WildAetherInfection.description>Energia errática contraída após 6h em surto selvagem (50%+). Curada com estabilizador de âmbar ou imunidade.</TM_AM_WildAetherInfection.description>
+  <TM_AM_NecroticBlight.label>praga necrótica</TM_AM_NecroticBlight.label>
+  <TM_AM_NecroticBlight.description>Corrupção necrótica após 8h em miasma (45%+). Curada com infusão de folha-luz ou repouso.</TM_AM_NecroticBlight.description>
+  <TM_AM_VoidSickness.label>doença do vazio</TM_AM_VoidSickness.label>
+  <TM_AM_VoidSickness.description>Exaustão causada por névoa do vazio (50%+ 6h) ou vácuo (&lt;15% 12h). Curada com tónico ou 24h em éter equilibrado (40-110%).</TM_AM_VoidSickness.description>
+  <TM_AM_ArcaneCrystallosis.label>cristalose arcana</TM_AM_ArcaneCrystallosis.label>
+  <TM_AM_ArcaneCrystallosis.description>Depósitos cristalinos nos canais de mana após sobrecarga ou éter acima de 220%. Dissolvida por solvente de cristal.</TM_AM_ArcaneCrystallosis.description>
+  <TM_AM_AetherProphylaxis.label>profilaxia etérica</TM_AM_AetherProphylaxis.label>
+  <TM_AM_AetherProphylaxis.description>Proteção herbal ou alcoólica que abranda a exposição a todas as doenças de éter.</TM_AM_AetherProphylaxis.description>
+  <TM_AM_AnimaCalmHD.label>calma de anima</TM_AM_AnimaCalmHD.label>
+  <TM_AM_AnimaCalmHD.description>Calor reconfortante do chá de anima e ervas. Melhora ligeiramente o humor e o descanso.</TM_AM_AnimaCalmHD.description>
+</LanguageData>

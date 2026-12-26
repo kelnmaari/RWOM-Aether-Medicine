@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_AetherWine.label>эфирное вино</TM_AM_AetherWine.label>
+  <TM_AM_AetherWine.description>Ароматное золотисто-янтарное вино из магических трав. Поднимает дух и даёт 24 часа сильной профилактики эфирных болезней (60%).</TM_AM_AetherWine.description>
+  <TM_AM_VoidGin.label>пустотный джин</TM_AM_VoidGin.label>
+  <TM_AM_VoidGin.description>Терпкий фиолетовый джин на горьких травах Бездны. Сильно снимает стресс и даёт 36 часов мощной профилактики (75%).</TM_AM_VoidGin.description>
+  <TM_AM_AetherBrandy.label>эфирный бренди</TM_AM_AetherBrandy.label>
+  <TM_AM_AetherBrandy.description>Роскошный медово-золотой крепкий напиток. Даёт 48 часов превосходной профилактики (80%).</TM_AM_AetherBrandy.description>
+  <TM_AM_AstralDawnCocktail.label>коктейль «Астральный рассвет»</TM_AM_AstralDawnCocktail.label>
+  <TM_AM_AstralDawnCocktail.description>Слоистый бирюзово-золотой коктейль. Восстанавливает ману, улучшает настроение и даёт 24 часа профилактики (65%).</TM_AM_AstralDawnCocktail.description>
+</LanguageData>

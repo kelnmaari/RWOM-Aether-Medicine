@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_Letter_Parasites>{0} contraiu parasitas de éter!</TM_AM_Letter_Parasites>
+  <TM_AM_Letter_WildInfection>{0} contraiu infeção de éter selvagem!</TM_AM_Letter_WildInfection>
+  <TM_AM_Letter_NecroticBlight>{0} contraiu praga necrótica!</TM_AM_Letter_NecroticBlight>
+  <TM_AM_Letter_VoidSickness>{0} adoeceu com doença do vazio!</TM_AM_Letter_VoidSickness>
+  <TM_AM_Letter_Crystallosis>{0} desenvolveu cristalose arcana!</TM_AM_Letter_Crystallosis>
+  <TM_AM_CleanAirRecovery>Recuperação em ar limpo (0-40%): {0}%</TM_AM_CleanAirRecovery>
+  <TM_AM_BalancedAetherRecovery>Recuperação em éter equilibrado (40-110%): {0}%</TM_AM_BalancedAetherRecovery>
+</LanguageData>

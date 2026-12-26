@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Optional luxury Aether drinks when Vanilla Brewing Expanded (VanillaExpanded.VBrewE) is active -->
+  <ThingDef ParentName="DrugBase">
+    <defName>TM_AM_AetherWine</defName>
+    <label>aether wine</label>
+    <description>An aromatic golden-amber vintage fermented from magical herbs. Raises spirits and grants 24 hours of strong Aether prophylaxis (60%).</description>
+    <graphicData><texPath>Things/Item/AetherMedicine/AetherWine</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases>
+      <MarketValue>38</MarketValue>
+      <Mass>0.30</Mass>
+      <WorkToMake>700</WorkToMake>
+    </statBases>
+    <thingCategories>
+      <li>VBE_DrinksSimpleSpirits</li>
+    </thingCategories>
+    <ingestible>
+      <foodType>Fluid</foodType>
+      <drugCategory>Social</drugCategory>
+      <preferability>NeverForNutrition</preferability>
+      <joy>0.65</joy>
+      <joyKind>Chemical</joyKind>
+      <baseIngestTicks>180</baseIngestTicks>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>AlcoholHigh</hediffDef><severity>0.22</severity></li>
+        <li Class="TorannMagic.AetherMedicine.IngestionOutcomeDoer_AetherMedicine">
+          <prophylaxisResistance>0.60</prophylaxisResistance>
+          <prophylaxisHours>24</prophylaxisHours>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug"><listOrder>1250</listOrder></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugBase">
+    <defName>TM_AM_VoidGin</defName>
+    <label>void gin</label>
+    <description>A crisp violet spirit distilled with bitter void botanicals. Strong stress relief and 36 hours of potent Aether prophylaxis (75%).</description>
+    <graphicData><texPath>Things/Item/AetherMedicine/VoidGin</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases>
+      <MarketValue>52</MarketValue>
+      <Mass>0.30</Mass>
+      <WorkToMake>850</WorkToMake>
+    </statBases>
+    <thingCategories>
+      <li>VBE_DrinksSimpleSpirits</li>
+    </thingCategories>
+    <ingestible>
+      <foodType>Fluid</foodType>
+      <drugCategory>Social</drugCategory>
+      <preferability>NeverForNutrition</preferability>
+      <joy>0.78</joy>
+      <joyKind>Chemical</joyKind>
+      <baseIngestTicks>160</baseIngestTicks>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>AlcoholHigh</hediffDef><severity>0.30</severity></li>
+        <li Class="TorannMagic.AetherMedicine.IngestionOutcomeDoer_AetherMedicine">
+          <prophylaxisResistance>0.75</prophylaxisResistance>
+          <prophylaxisHours>36</prophylaxisHours>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug"><listOrder>1255</listOrder></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugBase">
+    <defName>TM_AM_AetherBrandy</defName>
+    <label>aether brandy</label>
+    <description>A luminous honey-gold luxury spirit aged in arcane vessels. Grants 48 hours of superior Aether prophylaxis (80%) and softens mild fatigue.</description>
+    <graphicData><texPath>Things/Item/AetherMedicine/AetherBrandy</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases>
+      <MarketValue>78</MarketValue>
+      <Mass>0.35</Mass>
+      <WorkToMake>1100</WorkToMake>
+    </statBases>
+    <thingCategories>
+      <li>VBE_DrinksLuxurySpirits</li>
+    </thingCategories>
+    <ingestible>
+      <foodType>Fluid</foodType>
+      <drugCategory>Social</drugCategory>
+      <preferability>NeverForNutrition</preferability>
+      <joy>0.90</joy>
+      <joyKind>Chemical</joyKind>
+      <baseIngestTicks>180</baseIngestTicks>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>AlcoholHigh</hediffDef><severity>0.32</severity></li>
+        <li Class="TorannMagic.AetherMedicine.IngestionOutcomeDoer_AetherMedicine">
+          <prophylaxisResistance>0.80</prophylaxisResistance>
+          <prophylaxisHours>48</prophylaxisHours>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug"><listOrder>1260</listOrder></li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef ParentName="DrugBase">
+    <defName>TM_AM_AstralDawnCocktail</defName>
+    <label>astral dawn cocktail</label>
+    <description>A layered cyan-and-gold cocktail mixed at a bar. Restores a touch of mana, uplifts mood with minimal drunkenness, and grants 24 hours of Aether prophylaxis (65%).</description>
+    <graphicData><texPath>Things/Item/AetherMedicine/AstralDawnCocktail</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <statBases>
+      <MarketValue>65</MarketValue>
+      <Mass>0.20</Mass>
+      <WorkToMake>600</WorkToMake>
+    </statBases>
+    <ingestible>
+      <foodType>Fluid</foodType>
+      <drugCategory>Social</drugCategory>
+      <preferability>NeverForNutrition</preferability>
+      <joy>0.95</joy>
+      <joyKind>Chemical</joyKind>
+      <baseIngestTicks>150</baseIngestTicks>
+      <outcomeDoers>
+        <li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>AlcoholHigh</hediffDef><severity>0.12</severity></li>
+        <li Class="IngestionOutcomeDoer_GiveHediff"><hediffDef>TM_AM_AnimaCalmHD</hediffDef><severity>1.0</severity></li>
+        <li Class="TorannMagic.AetherMedicine.IngestionOutcomeDoer_AetherMedicine">
+          <manaRestore>0.20</manaRestore>
+          <prophylaxisResistance>0.65</prophylaxisResistance>
+          <prophylaxisHours>24</prophylaxisHours>
+        </li>
+      </outcomeDoers>
+    </ingestible>
+    <comps>
+      <li Class="CompProperties_Drug"><listOrder>1265</listOrder></li>
+    </comps>
+  </ThingDef>
+
+  <!-- Recipes (fallback without Ecology; automatically upgraded by VBrewE_Ecology_Recipes_Patch.xml when Ecology is active) -->
+  <RecipeDef>
+    <defName>TM_AM_MakeAetherWine</defName>
+    <label>ferment aether wine</label>
+    <description>Ferment Aether Wine from hops and magicyte.</description>
+    <jobString>Fermenting aether wine.</jobString>
+    <workAmount>750</workAmount>
+    <recipeUsers><li>VBE_Bar</li><li>Brewery</li><li>DrugLab</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>Hops</li></thingDefs></filter><count>8</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>5</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>Hops</li><li>RawMagicyte</li></thingDefs></fixedIngredientFilter>
+    <products><TM_AM_AetherWine>2</TM_AM_AetherWine></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_AM_MakeVoidGin</defName>
+    <label>distill void gin</label>
+    <description>Distill crisp Void Gin with bitter herbal notes.</description>
+    <jobString>Distilling void gin.</jobString>
+    <workAmount>900</workAmount>
+    <recipeUsers><li>VBE_Bar</li><li>DrugLab</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>6</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>RawMagicyte</li></thingDefs></fixedIngredientFilter>
+    <products><TM_AM_VoidGin>2</TM_AM_VoidGin></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_AM_MakeAetherBrandy</defName>
+    <label>distill aether brandy</label>
+    <description>Distill luxury Aether Brandy offering 48 hours of prophylaxis.</description>
+    <jobString>Distilling aether brandy.</jobString>
+    <workAmount>1200</workAmount>
+    <recipeUsers><li>VBE_Bar</li><li>DrugLab</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>MedicineHerbal</li></thingDefs></filter><count>4</count></li>
+      <li><filter><thingDefs><li>TM_ManaCrystal_Anima</li><li>TM_ManaCrystal_Pure</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>MedicineHerbal</li><li>TM_ManaCrystal_Anima</li><li>TM_ManaCrystal_Pure</li></thingDefs></fixedIngredientFilter>
+    <products><TM_AM_AetherBrandy>2</TM_AM_AetherBrandy></products>
+  </RecipeDef>
+
+  <RecipeDef>
+    <defName>TM_AM_MakeAstralDawnCocktail</defName>
+    <label>mix astral dawn cocktail</label>
+    <description>Mix an Astral Dawn cocktail from Aether Wine and Anima Tea.</description>
+    <jobString>Mixing astral dawn cocktail.</jobString>
+    <workAmount>500</workAmount>
+    <recipeUsers><li>VBE_Bar</li></recipeUsers>
+    <ingredients>
+      <li><filter><thingDefs><li>TM_AM_AetherWine</li></thingDefs></filter><count>1</count></li>
+      <li><filter><thingDefs><li>TM_AM_AnimaTea</li></thingDefs></filter><count>1</count></li>
+    </ingredients>
+    <fixedIngredientFilter><thingDefs><li>TM_AM_AetherWine</li><li>TM_AM_AnimaTea</li></thingDefs></fixedIngredientFilter>
+    <products><TM_AM_AstralDawnCocktail>1</TM_AM_AstralDawnCocktail></products>
+  </RecipeDef>
+</Defs>

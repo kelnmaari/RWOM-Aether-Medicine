@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_AetherWine.label>以太葡萄酒</TM_AM_AetherWine.label>
+  <TM_AM_AetherWine.description>以魔法草药酿制的金琥珀色佳酿，提供24小时强效以太疾病预防（60%）。</TM_AM_AetherWine.description>
+  <TM_AM_VoidGin.label>虚空金酒</TM_AM_VoidGin.label>
+  <TM_AM_VoidGin.description>以苦涩虚空草本蒸馏的紫色烈酒，提供36小时强力预防（75%）。</TM_AM_VoidGin.description>
+  <TM_AM_AetherBrandy.label>以太白兰地</TM_AM_AetherBrandy.label>
+  <TM_AM_AetherBrandy.description>蜜金色的奢华陈酿烈酒，提供48小时卓越预防（80%）。</TM_AM_AetherBrandy.description>
+  <TM_AM_AstralDawnCocktail.label>星界黎明鸡尾酒</TM_AM_AstralDawnCocktail.label>
+  <TM_AM_AstralDawnCocktail.description>青金分层的招牌鸡尾酒，回复魔力并提供24小时预防（65%）。</TM_AM_AstralDawnCocktail.description>
+</LanguageData>

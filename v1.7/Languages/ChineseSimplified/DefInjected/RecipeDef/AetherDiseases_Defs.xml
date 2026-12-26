@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_MakeVoidVermifuge.label>酿造虚空驱虫剂</TM_AM_MakeVoidVermifuge.label>
+  <TM_AM_MakeVoidVermifuge.description>酿造治疗以太寄生虫的虚空驱虫剂。</TM_AM_MakeVoidVermifuge.description>
+  <TM_AM_MakeVoidVermifuge.jobString>正在酿造虚空驱虫剂。</TM_AM_MakeVoidVermifuge.jobString>
+  <TM_AM_MakeAmberStabilizer.label>酿造琥珀稳定剂</TM_AM_MakeAmberStabilizer.label>
+  <TM_AM_MakeAmberStabilizer.description>酿造治疗狂野以太感染的琥珀稳定剂。</TM_AM_MakeAmberStabilizer.description>
+  <TM_AM_MakeAmberStabilizer.jobString>正在酿造琥珀稳定剂。</TM_AM_MakeAmberStabilizer.jobString>
+  <TM_AM_MakeLightleafInfusion.label>煎煮光叶浸剂</TM_AM_MakeLightleafInfusion.label>
+  <TM_AM_MakeLightleafInfusion.description>煎煮治疗坏死枯萎症的光叶浸剂。</TM_AM_MakeLightleafInfusion.description>
+  <TM_AM_MakeLightleafInfusion.jobString>正在煎煮光叶浸剂。</TM_AM_MakeLightleafInfusion.jobString>
+  <TM_AM_MakeAetherTideTonic.label>酿造以太潮汐补剂</TM_AM_MakeAetherTideTonic.label>
+  <TM_AM_MakeAetherTideTonic.description>酿造治疗虚空病的以太潮汐补剂。</TM_AM_MakeAetherTideTonic.description>
+  <TM_AM_MakeAetherTideTonic.jobString>正在酿造以太潮汐补剂。</TM_AM_MakeAetherTideTonic.jobString>
+  <TM_AM_MakeCrystalSolvent.label>配制晶体溶剂</TM_AM_MakeCrystalSolvent.label>
+  <TM_AM_MakeCrystalSolvent.description>配制治疗奥术结晶症的晶体溶剂。</TM_AM_MakeCrystalSolvent.description>
+  <TM_AM_MakeCrystalSolvent.jobString>正在配制晶体溶剂。</TM_AM_MakeCrystalSolvent.jobString>
+  <TM_AM_MakeAnimaTea.label>冲泡阿尼玛茶</TM_AM_MakeAnimaTea.label>
+  <TM_AM_MakeAnimaTea.description>冲泡带预防效果的阿尼玛茶。</TM_AM_MakeAnimaTea.description>
+  <TM_AM_MakeAnimaTea.jobString>正在冲泡阿尼玛茶。</TM_AM_MakeAnimaTea.jobString>
+  <TM_AM_MakeSparkJoint.label>卷制星火卷烟</TM_AM_MakeSparkJoint.label>
+  <TM_AM_MakeSparkJoint.description>卷制掺入魔晶的星火卷烟。</TM_AM_MakeSparkJoint.description>
+  <TM_AM_MakeSparkJoint.jobString>正在卷制星火卷烟。</TM_AM_MakeSparkJoint.jobString>
+  <TM_AM_MakeVoidBitters.label>酿造虚空苦酒</TM_AM_MakeVoidBitters.label>
+  <TM_AM_MakeVoidBitters.description>酿造提供24小时预防的虚空苦酒。</TM_AM_MakeVoidBitters.description>
+  <TM_AM_MakeVoidBitters.jobString>正在酿造虚空苦酒。</TM_AM_MakeVoidBitters.jobString>
+  <TM_AM_MakeAetherAle.label>酿造以太麦酒</TM_AM_MakeAetherAle.label>
+  <TM_AM_MakeAetherAle.description>酿造草药以太麦酒。</TM_AM_MakeAetherAle.description>
+  <TM_AM_MakeAetherAle.jobString>正在酿造以太麦酒。</TM_AM_MakeAetherAle.jobString>
+</LanguageData>

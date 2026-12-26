@@ -8,4 +8,22 @@
   <TM_AM_AnimaCompress.description>具有安抚功效的敷布。可消除魔力枯竭与以太过载，并赋予轻度仙灵恩泽。</TM_AM_AnimaCompress.description>
   <TM_AM_MiasmaPurifier.label>瘴气净化剂</TM_AM_MiasmaPurifier.label>
   <TM_AM_MiasmaPurifier.description>可消除死灵寒意、虚空恐惧与轻度以太沉默的净化药剂。</TM_AM_MiasmaPurifier.description>
+  <TM_AM_VoidVermifuge.label>虚空驱虫剂</TM_AM_VoidVermifuge.label>
+  <TM_AM_VoidVermifuge.description>苦涩的紫色药剂，可驱除以太寄生虫并提供15天免疫。</TM_AM_VoidVermifuge.description>
+  <TM_AM_AmberStabilizer.label>琥珀稳定剂</TM_AM_AmberStabilizer.label>
+  <TM_AM_AmberStabilizer.description>温暖的金色补剂，可平复并治愈狂野以太感染。</TM_AM_AmberStabilizer.description>
+  <TM_AM_LightleafInfusion.label>光叶浸剂</TM_AM_LightleafInfusion.label>
+  <TM_AM_LightleafInfusion.description>翠绿色的复原药茶，可清除体内的坏死枯萎症。</TM_AM_LightleafInfusion.description>
+  <TM_AM_AetherTideTonic.label>以太潮汐补剂</TM_AM_AetherTideTonic.label>
+  <TM_AM_AetherTideTonic.description>闪烁的银蓝色补剂，可补充魔力并治愈虚空病。</TM_AM_AetherTideTonic.description>
+  <TM_AM_CrystalSolvent.label>晶体溶剂</TM_AM_CrystalSolvent.label>
+  <TM_AM_CrystalSolvent.description>锐利的金青色溶剂，可溶解奥术结晶症的晶体沉积。</TM_AM_CrystalSolvent.description>
+  <TM_AM_AnimaTea.label>阿尼玛茶</TM_AM_AnimaTea.label>
+  <TM_AM_AnimaTea.description>舒缓的翠绿草药茶，提升心情、缓解疲劳并提供12小时以太疾病预防（45%）。</TM_AM_AnimaTea.description>
+  <TM_AM_SparkJoint.label>星火卷烟</TM_AM_SparkJoint.label>
+  <TM_AM_SparkJoint.description>掺入少量魔晶的芳香草药卷烟。放松心神、回复少量魔力并提供12小时预防（45%）。</TM_AM_SparkJoint.description>
+  <TM_AM_VoidBitters.label>虚空苦酒</TM_AM_VoidBitters.label>
+  <TM_AM_VoidBitters.description>浓烈的紫色草药酊剂，缓解压力并提供24小时以太疾病预防（60%）。</TM_AM_VoidBitters.description>
+  <TM_AM_AetherAle.label>以太麦酒</TM_AM_AetherAle.label>
+  <TM_AM_AetherAle.description>泡沫丰富、微微发光的草药麦酒，带来愉悦与12小时预防（40%）。</TM_AM_AetherAle.description>
 </LanguageData>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_MakeVoidVermifuge.label>虚無の駆虫薬を作る</TM_AM_MakeVoidVermifuge.label>
+  <TM_AM_MakeVoidVermifuge.description>エーテル寄生虫を治す駆虫薬を調合する。</TM_AM_MakeVoidVermifuge.description>
+  <TM_AM_MakeVoidVermifuge.jobString>虚無の駆虫薬を調合中。</TM_AM_MakeVoidVermifuge.jobString>
+  <TM_AM_MakeAmberStabilizer.label>琥珀の安定薬を作る</TM_AM_MakeAmberStabilizer.label>
+  <TM_AM_MakeAmberStabilizer.description>野生エーテル感染を治す安定薬を調合する。</TM_AM_MakeAmberStabilizer.description>
+  <TM_AM_MakeAmberStabilizer.jobString>琥珀の安定薬を調合中。</TM_AM_MakeAmberStabilizer.jobString>
+  <TM_AM_MakeLightleafInfusion.label>光葉の煎じ薬を作る</TM_AM_MakeLightleafInfusion.label>
+  <TM_AM_MakeLightleafInfusion.description>壊死枯れ病を治す煎じ薬を作る。</TM_AM_MakeLightleafInfusion.description>
+  <TM_AM_MakeLightleafInfusion.jobString>光葉の煎じ薬を調合中。</TM_AM_MakeLightleafInfusion.jobString>
+  <TM_AM_MakeAetherTideTonic.label>エーテル潮汐トニックを作る</TM_AM_MakeAetherTideTonic.label>
+  <TM_AM_MakeAetherTideTonic.description>虚無病を治すトニックを調合する。</TM_AM_MakeAetherTideTonic.description>
+  <TM_AM_MakeAetherTideTonic.jobString>エーテル潮汐トニックを調合中。</TM_AM_MakeAetherTideTonic.jobString>
+  <TM_AM_MakeCrystalSolvent.label>結晶溶解液を作る</TM_AM_MakeCrystalSolvent.label>
+  <TM_AM_MakeCrystalSolvent.description>秘術結晶症を治す溶解液を作る。</TM_AM_MakeCrystalSolvent.description>
+  <TM_AM_MakeCrystalSolvent.jobString>結晶溶解液を調合中。</TM_AM_MakeCrystalSolvent.jobString>
+  <TM_AM_MakeAnimaTea.label>アニマティーを淹れる</TM_AM_MakeAnimaTea.label>
+  <TM_AM_MakeAnimaTea.description>予防効果のあるアニマティーを淹れる。</TM_AM_MakeAnimaTea.description>
+  <TM_AM_MakeAnimaTea.jobString>アニマティーを淹れ中。</TM_AM_MakeAnimaTea.jobString>
+  <TM_AM_MakeSparkJoint.label>スパークジョイントを巻く</TM_AM_MakeSparkJoint.label>
+  <TM_AM_MakeSparkJoint.description>魔晶入りのスパークジョイントを巻く。</TM_AM_MakeSparkJoint.description>
+  <TM_AM_MakeSparkJoint.jobString>スパークジョイントを巻き中。</TM_AM_MakeSparkJoint.jobString>
+  <TM_AM_MakeVoidBitters.label>虚無ビターズを作る</TM_AM_MakeVoidBitters.label>
+  <TM_AM_MakeVoidBitters.description>24時間予防の虚無ビターズを調合する。</TM_AM_MakeVoidBitters.description>
+  <TM_AM_MakeVoidBitters.jobString>虚無ビターズを調合中。</TM_AM_MakeVoidBitters.jobString>
+  <TM_AM_MakeAetherAle.label>エーテルエールを醸造する</TM_AM_MakeAetherAle.label>
+  <TM_AM_MakeAetherAle.description>薬草入りエーテルエールを醸造する。</TM_AM_MakeAetherAle.description>
+  <TM_AM_MakeAetherAle.jobString>エーテルエールを醸造中。</TM_AM_MakeAetherAle.jobString>
+</LanguageData>

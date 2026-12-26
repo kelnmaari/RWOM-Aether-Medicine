@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_AetherParasites.label>parásitos de éter</TM_AM_AetherParasites.label>
+  <TM_AM_AetherParasites.description>Parásitos que drenan maná y aumentan el dolor en tramos de 25% por encima de 50% de éter. Se curan con vermífugo o 24h en éter bajo (0-40%), dando 15 días de inmunidad.</TM_AM_AetherParasites.description>
+  <TM_AM_AetherParasitesImmunity.label>inmunidad a parásitos de éter</TM_AM_AetherParasitesImmunity.label>
+  <TM_AM_AetherParasitesImmunity.description>Resistencia temporal de 15 días tras curar los parásitos de éter.</TM_AM_AetherParasitesImmunity.description>
+  <TM_AM_WildAetherInfection.label>infección de éter salvaje</TM_AM_WildAetherInfection.label>
+  <TM_AM_WildAetherInfection.description>Energía errática tras más de 6h en oleada salvaje (50%+). Se cura con estabilizador de ámbar o inmunidad.</TM_AM_WildAetherInfection.description>
+  <TM_AM_NecroticBlight.label>plaga necrótica</TM_AM_NecroticBlight.label>
+  <TM_AM_NecroticBlight.description>Corrupción necrótica tras 8h en miasma (45%+). Se cura con infusión de hojaluz o descanso.</TM_AM_NecroticBlight.description>
+  <TM_AM_VoidSickness.label>enfermedad del vacío</TM_AM_VoidSickness.label>
+  <TM_AM_VoidSickness.description>Agotamiento por bruma del vacío (50%+ 6h) o vacío (&lt;15% 12h). Se cura con tónico o 24h en éter equilibrado (40-110%).</TM_AM_VoidSickness.description>
+  <TM_AM_ArcaneCrystallosis.label>cristalosis arcana</TM_AM_ArcaneCrystallosis.label>
+  <TM_AM_ArcaneCrystallosis.description>Depósitos cristalinos en los canales de maná tras sobrecarga o éter sobre 220%. Se disuelve con disolvente de cristal.</TM_AM_ArcaneCrystallosis.description>
+  <TM_AM_AetherProphylaxis.label>profilaxis etérica</TM_AM_AetherProphylaxis.label>
+  <TM_AM_AetherProphylaxis.description>Protección herbal o alcohólica que reduce la exposición a todas las enfermedades de éter.</TM_AM_AetherProphylaxis.description>
+  <TM_AM_AnimaCalmHD.label>calma de anima</TM_AM_AnimaCalmHD.label>
+  <TM_AM_AnimaCalmHD.description>Calor reconfortante del té de anima y las hierbas. Mejora levemente el ánimo y el descanso.</TM_AM_AnimaCalmHD.description>
+</LanguageData>

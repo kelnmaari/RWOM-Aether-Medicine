@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_MakeVoidVermifuge.label>preparar vermífugo del vacío</TM_AM_MakeVoidVermifuge.label>
+  <TM_AM_MakeVoidVermifuge.description>Preparar vermífugo contra parásitos de éter.</TM_AM_MakeVoidVermifuge.description>
+  <TM_AM_MakeVoidVermifuge.jobString>Preparando vermífugo del vacío.</TM_AM_MakeVoidVermifuge.jobString>
+  <TM_AM_MakeAmberStabilizer.label>preparar estabilizador de ámbar</TM_AM_MakeAmberStabilizer.label>
+  <TM_AM_MakeAmberStabilizer.description>Preparar estabilizador contra infección de éter salvaje.</TM_AM_MakeAmberStabilizer.description>
+  <TM_AM_MakeAmberStabilizer.jobString>Preparando estabilizador de ámbar.</TM_AM_MakeAmberStabilizer.jobString>
+  <TM_AM_MakeLightleafInfusion.label>preparar infusión de hojaluz</TM_AM_MakeLightleafInfusion.label>
+  <TM_AM_MakeLightleafInfusion.description>Preparar infusión contra plaga necrótica.</TM_AM_MakeLightleafInfusion.description>
+  <TM_AM_MakeLightleafInfusion.jobString>Preparando infusión de hojaluz.</TM_AM_MakeLightleafInfusion.jobString>
+  <TM_AM_MakeAetherTideTonic.label>preparar tónico de marea de éter</TM_AM_MakeAetherTideTonic.label>
+  <TM_AM_MakeAetherTideTonic.description>Preparar tónico contra enfermedad del vacío.</TM_AM_MakeAetherTideTonic.description>
+  <TM_AM_MakeAetherTideTonic.jobString>Preparando tónico de marea de éter.</TM_AM_MakeAetherTideTonic.jobString>
+  <TM_AM_MakeCrystalSolvent.label>preparar disolvente de cristal</TM_AM_MakeCrystalSolvent.label>
+  <TM_AM_MakeCrystalSolvent.description>Preparar disolvente contra cristalosis arcana.</TM_AM_MakeCrystalSolvent.description>
+  <TM_AM_MakeCrystalSolvent.jobString>Preparando disolvente de cristal.</TM_AM_MakeCrystalSolvent.jobString>
+  <TM_AM_MakeAnimaTea.label>preparar té de anima</TM_AM_MakeAnimaTea.label>
+  <TM_AM_MakeAnimaTea.description>Preparar té de anima calmante.</TM_AM_MakeAnimaTea.description>
+  <TM_AM_MakeAnimaTea.jobString>Preparando té de anima.</TM_AM_MakeAnimaTea.jobString>
+  <TM_AM_MakeSparkJoint.label>liar cigarros de chispa</TM_AM_MakeSparkJoint.label>
+  <TM_AM_MakeSparkJoint.description>Liar cigarros relajantes con magicita.</TM_AM_MakeSparkJoint.description>
+  <TM_AM_MakeSparkJoint.jobString>Liando cigarros de chispa.</TM_AM_MakeSparkJoint.jobString>
+  <TM_AM_MakeVoidBitters.label>preparar amargos del vacío</TM_AM_MakeVoidBitters.label>
+  <TM_AM_MakeVoidBitters.description>Preparar tintura para 24h de profilaxis.</TM_AM_MakeVoidBitters.description>
+  <TM_AM_MakeVoidBitters.jobString>Preparando amargos del vacío.</TM_AM_MakeVoidBitters.jobString>
+  <TM_AM_MakeAetherAle.label>elaborar cerveza de éter</TM_AM_MakeAetherAle.label>
+  <TM_AM_MakeAetherAle.description>Elaborar cerveza artesanal de éter.</TM_AM_MakeAetherAle.description>
+  <TM_AM_MakeAetherAle.jobString>Elaborando cerveza de éter.</TM_AM_MakeAetherAle.jobString>
+</LanguageData>

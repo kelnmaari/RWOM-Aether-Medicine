@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_AetherWine.label>eter şarabı</TM_AM_AetherWine.label>
+  <TM_AM_AetherWine.description>24 saat güçlü eter koruması (%60) sağlayan aromatik altın şarap.</TM_AM_AetherWine.description>
+  <TM_AM_VoidGin.label>boşluk cini</TM_AM_VoidGin.label>
+  <TM_AM_VoidGin.description>36 saat güçlü eter koruması (%75) sağlayan sert mor cin.</TM_AM_VoidGin.description>
+  <TM_AM_AetherBrandy.label>eter brendisi</TM_AM_AetherBrandy.label>
+  <TM_AM_AetherBrandy.description>48 saat üstün eter koruması (%80) sağlayan lüks altın içki.</TM_AM_AetherBrandy.description>
+  <TM_AM_AstralDawnCocktail.label>astral şafak kokteyli</TM_AM_AstralDawnCocktail.label>
+  <TM_AM_AstralDawnCocktail.description>Mana yenileyen ve 24 saat koruma (%65) veren katmanlı kokteyl.</TM_AM_AstralDawnCocktail.description>
+</LanguageData>

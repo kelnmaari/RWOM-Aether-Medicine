@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_MakeAetherWine.label>збродити ефірне вино</TM_AM_MakeAetherWine.label>
+  <TM_AM_MakeAetherWine.description>Збродити ароматне ефірне вино.</TM_AM_MakeAetherWine.description>
+  <TM_AM_MakeAetherWine.jobString>Зброджує ефірне вино.</TM_AM_MakeAetherWine.jobString>
+  <TM_AM_MakeVoidGin.label>перегнати порожнечний джин</TM_AM_MakeVoidGin.label>
+  <TM_AM_MakeVoidGin.description>Перегнати міцний порожнечний джин.</TM_AM_MakeVoidGin.description>
+  <TM_AM_MakeVoidGin.jobString>Переганяє порожнечний джин.</TM_AM_MakeVoidGin.jobString>
+  <TM_AM_MakeAetherBrandy.label>перегнати ефірний бренді</TM_AM_MakeAetherBrandy.label>
+  <TM_AM_MakeAetherBrandy.description>Перегнати розкішний ефірний бренді.</TM_AM_MakeAetherBrandy.description>
+  <TM_AM_MakeAetherBrandy.jobString>Переганяє ефірний бренді.</TM_AM_MakeAetherBrandy.jobString>
+  <TM_AM_MakeAstralDawnCocktail.label>змішати «Астральний світанок»</TM_AM_MakeAstralDawnCocktail.label>
+  <TM_AM_MakeAstralDawnCocktail.description>Змішати коктейль із ефірного вина та чаю аніми.</TM_AM_MakeAstralDawnCocktail.description>
+  <TM_AM_MakeAstralDawnCocktail.jobString>Змішує «Астральний світанок».</TM_AM_MakeAstralDawnCocktail.jobString>
+</LanguageData>

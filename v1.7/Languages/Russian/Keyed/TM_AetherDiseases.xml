@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_Letter_Parasites>{0} заразился(лась) эфирными паразитами!</TM_AM_Letter_Parasites>
+  <TM_AM_Letter_WildInfection>{0} получил(а) эфирное заражение!</TM_AM_Letter_WildInfection>
+  <TM_AM_Letter_NecroticBlight>{0} заболел(а) некротической хворью!</TM_AM_Letter_NecroticBlight>
+  <TM_AM_Letter_VoidSickness>{0} заболел(а) пустотной болезнью!</TM_AM_Letter_VoidSickness>
+  <TM_AM_Letter_Crystallosis>У {0} развился арканный кристаллоз!</TM_AM_Letter_Crystallosis>
+  <TM_AM_CleanAirRecovery>Восстановление в чистом воздухе (0-40%): {0}%</TM_AM_CleanAirRecovery>
+  <TM_AM_BalancedAetherRecovery>Восстановление в ровном эфире (40-110%): {0}%</TM_AM_BalancedAetherRecovery>
+</LanguageData>

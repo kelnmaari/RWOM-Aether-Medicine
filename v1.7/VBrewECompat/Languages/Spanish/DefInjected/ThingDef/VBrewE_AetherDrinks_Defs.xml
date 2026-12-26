@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_AetherWine.label>vino de éter</TM_AM_AetherWine.label>
+  <TM_AM_AetherWine.description>Vino ámbar dorado aromático con 24h de profilaxis fuerte (60%).</TM_AM_AetherWine.description>
+  <TM_AM_VoidGin.label>ginebra del vacío</TM_AM_VoidGin.label>
+  <TM_AM_VoidGin.description>Destilado violeta intenso con 36h de profilaxis potente (75%).</TM_AM_VoidGin.description>
+  <TM_AM_AetherBrandy.label>brandy de éter</TM_AM_AetherBrandy.label>
+  <TM_AM_AetherBrandy.description>Licor de lujo dorado con 48h de profilaxis superior (80%).</TM_AM_AetherBrandy.description>
+  <TM_AM_AstralDawnCocktail.label>cóctel alba astral</TM_AM_AstralDawnCocktail.label>
+  <TM_AM_AstralDawnCocktail.description>Cóctel en capas que restaura maná y da 24h de profilaxis (65%).</TM_AM_AstralDawnCocktail.description>
+</LanguageData>

@@ -8,4 +8,22 @@
   <TM_AM_AnimaCompress.description>心を鎮める湿布薬。魔力枯渇とエーテル過負荷を取り除き、穏やかなアニマの恩寵をもたらします。</TM_AM_AnimaCompress.description>
   <TM_AM_MiasmaPurifier.label>瘴気浄化薬</TM_AM_MiasmaPurifier.label>
   <TM_AM_MiasmaPurifier.description>死霊の冷気・虚空の恐怖・軽度のエーテル沈黙を取り除く浄化の霊薬。</TM_AM_MiasmaPurifier.description>
+  <TM_AM_VoidVermifuge.label>虚無の駆虫薬</TM_AM_VoidVermifuge.label>
+  <TM_AM_VoidVermifuge.description>エーテル寄生虫を駆除し、15日間の免疫を与える苦い紫色の霊薬。</TM_AM_VoidVermifuge.description>
+  <TM_AM_AmberStabilizer.label>琥珀の安定薬</TM_AM_AmberStabilizer.label>
+  <TM_AM_AmberStabilizer.description>野生エーテル感染を鎮めて治癒する温かな金色のトニック。</TM_AM_AmberStabilizer.description>
+  <TM_AM_LightleafInfusion.label>光葉の煎じ薬</TM_AM_LightleafInfusion.label>
+  <TM_AM_LightleafInfusion.description>体内の壊死枯れ病を取り除く翠色の回復茶。</TM_AM_LightleafInfusion.description>
+  <TM_AM_AetherTideTonic.label>エーテル潮汐トニック</TM_AM_AetherTideTonic.label>
+  <TM_AM_AetherTideTonic.description>魔力を少し回復し虚無病を治す銀青色のきらめくトニック。</TM_AM_AetherTideTonic.description>
+  <TM_AM_CrystalSolvent.label>結晶溶解液</TM_AM_CrystalSolvent.label>
+  <TM_AM_CrystalSolvent.description>秘術結晶症の結晶沈着を溶かす金青色の鋭い溶剤。</TM_AM_CrystalSolvent.description>
+  <TM_AM_AnimaTea.label>アニマティー</TM_AM_AnimaTea.label>
+  <TM_AM_AnimaTea.description>気分を和らげ疲労を抑え、12時間のエーテル病予防（45%）を与える薬草茶。</TM_AM_AnimaTea.description>
+  <TM_AM_SparkJoint.label>スパークジョイント</TM_AM_SparkJoint.label>
+  <TM_AM_SparkJoint.description>魔晶をひと摘み混ぜた香り高い薬草煙草。少量の魔力を回復し12時間の予防（45%）を与える。</TM_AM_SparkJoint.description>
+  <TM_AM_VoidBitters.label>虚無ビターズ</TM_AM_VoidBitters.label>
+  <TM_AM_VoidBitters.description>ストレスを和らげ、24時間のエーテル病予防（60%）を与える強い紫色の薬草酒。</TM_AM_VoidBitters.description>
+  <TM_AM_AetherAle.label>エーテルエール</TM_AM_AetherAle.label>
+  <TM_AM_AetherAle.description>ほのかに光る泡立ち豊かな薬草エール。12時間のエーテル病予防（40%）を与える。</TM_AM_AetherAle.description>
 </LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_AetherParasites.label>эфирные паразиты</TM_AM_AetherParasites.label>
+  <TM_AM_AetherParasites.description>Мелкие паразиты в энергетических каналах. Вытягивают ману (или силы у немагов) и усиливают боль с шагом 25% при концентрации эфира выше 50%. Лечится пустотным вермифугом или сутками в слабом эфире (0-40%), после чего даётся 15 дней иммунитета.</TM_AM_AetherParasites.description>
+  <TM_AM_AetherParasitesImmunity.label>иммунитет к эфирным паразитам</TM_AM_AetherParasitesImmunity.label>
+  <TM_AM_AetherParasitesImmunity.description>Временная защита после исцеления от эфирных паразитов. Предотвращает повторное заражение на 15 дней.</TM_AM_AetherParasitesImmunity.description>
+  <TM_AM_WildAetherInfection.label>эфирное заражение</TM_AM_WildAetherInfection.label>
+  <TM_AM_WildAetherInfection.description>Нестабильная дикая энергия в нервной системе после более 6 часов в диком эфире (50%+). Вызывает искры, тратит ману и снижает скорость работы. Лечится янтарным стабилизатором или выработкой иммунитета.</TM_AM_WildAetherInfection.description>
+  <TM_AM_NecroticBlight.label>некротическая хворь</TM_AM_NecroticBlight.label>
+  <TM_AM_NecroticBlight.description>Некротическое поражение после более 8 часов в плотной некротической миазме (45%+). Подавляет фильтрацию крови и настроение. Лечится настоем светлолиста или лечением в постели.</TM_AM_NecroticBlight.description>
+  <TM_AM_VoidSickness.label>пустотная болезнь</TM_AM_VoidSickness.label>
+  <TM_AM_VoidSickness.description>Опустошающая слабость от долгого нахождения в дымке Бездны (50%+ 6 ч) или эфирном вакууме (&lt;15% 12 ч). Лечится тоником эфирного прилива или сутками в ровном эфире (40-110%).</TM_AM_VoidSickness.description>
+  <TM_AM_ArcaneCrystallosis.label>арканный кристаллоз</TM_AM_ArcaneCrystallosis.label>
+  <TM_AM_ArcaneCrystallosis.description>Мелкие кристаллические отложения в каналах маны от перегрузки или эфира выше 220%. Ослабевает ниже 100% эфира или растворяется растворителем кристаллов.</TM_AM_ArcaneCrystallosis.description>
+  <TM_AM_AetherProphylaxis.label>эфирная профилактика</TM_AM_AetherProphylaxis.label>
+  <TM_AM_AetherProphylaxis.description>Защитный травяной или спиртовой эффект, замедляющий накопление всех эфирных болезней и снижающий шанс случайного заражения паразитами.</TM_AM_AetherProphylaxis.description>
+  <TM_AM_AnimaCalmHD.label>спокойствие анимы</TM_AM_AnimaCalmHD.label>
+  <TM_AM_AnimaCalmHD.description>Мягкое успокаивающее тепло от чая анимы и трав. Слегка улучшает настроение и отдых.</TM_AM_AnimaCalmHD.description>
+</LanguageData>

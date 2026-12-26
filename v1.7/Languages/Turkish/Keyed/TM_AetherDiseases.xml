@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_Letter_Parasites>{0} eter parazitlerine yakalandı!</TM_AM_Letter_Parasites>
+  <TM_AM_Letter_WildInfection>{0} vahşi eter enfeksiyonuna yakalandı!</TM_AM_Letter_WildInfection>
+  <TM_AM_Letter_NecroticBlight>{0} nekrotik çürüklüğe yakalandı!</TM_AM_Letter_NecroticBlight>
+  <TM_AM_Letter_VoidSickness>{0} boşluk hastalığına yakalandı!</TM_AM_Letter_VoidSickness>
+  <TM_AM_Letter_Crystallosis>{0} arkaik kristalloz geliştirdi!</TM_AM_Letter_Crystallosis>
+  <TM_AM_CleanAirRecovery>Temiz havada iyileşme (0-40%): {0}%</TM_AM_CleanAirRecovery>
+  <TM_AM_BalancedAetherRecovery>Dengeli eterde iyileşme (40-110%): {0}%</TM_AM_BalancedAetherRecovery>
+</LanguageData>

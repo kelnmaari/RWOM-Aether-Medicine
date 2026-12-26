@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_AetherParasites.label>ефірні паразити</TM_AM_AetherParasites.label>
+  <TM_AM_AetherParasites.description>Дрібні паразити в каналах мани. Витягують ману й підсилюють біль із кроком 25% при концентрації ефіру понад 50%. Лікується верміфугом або добою в слабкому ефірі (0-40%), дає 15 днів імунітету.</TM_AM_AetherParasites.description>
+  <TM_AM_AetherParasitesImmunity.label>імунітет до ефірних паразитів</TM_AM_AetherParasitesImmunity.label>
+  <TM_AM_AetherParasitesImmunity.description>Тимчасовий захист після зцілення від ефірних паразитів на 15 днів.</TM_AM_AetherParasitesImmunity.description>
+  <TM_AM_WildAetherInfection.label>ефірне зараження</TM_AM_WildAetherInfection.label>
+  <TM_AM_WildAetherInfection.description>Нестабільна дика енергія після понад 6 годин у дикому ефірі (50%+). Лікується бурштиновим стабілізатором або імунітетом.</TM_AM_WildAetherInfection.description>
+  <TM_AM_NecroticBlight.label>некротична хвороба</TM_AM_NecroticBlight.label>
+  <TM_AM_NecroticBlight.description>Некротичне ураження після понад 8 годин у міазмі (45%+). Лікується настоєм світлолиста або доглядом.</TM_AM_NecroticBlight.description>
+  <TM_AM_VoidSickness.label>порожнечна хвороба</TM_AM_VoidSickness.label>
+  <TM_AM_VoidSickness.description>Слабкість від серпанку Порожнечі (50%+ 6 год) або вакууму (&lt;15% 12 год). Лікується тоніком або добою в рівному ефірі (40-110%).</TM_AM_VoidSickness.description>
+  <TM_AM_ArcaneCrystallosis.label>арканний кристалоз</TM_AM_ArcaneCrystallosis.label>
+  <TM_AM_ArcaneCrystallosis.description>Кристалічні відкладення у каналах мани від перевантаження або ефіру понад 220%. Розчиняється розчинником кристалів.</TM_AM_ArcaneCrystallosis.description>
+  <TM_AM_AetherProphylaxis.label>ефірна профілактика</TM_AM_AetherProphylaxis.label>
+  <TM_AM_AetherProphylaxis.description>Захисний ефект, що уповільнює розвиток усіх ефірних хвороб.</TM_AM_AetherProphylaxis.description>
+  <TM_AM_AnimaCalmHD.label>спокій аніми</TM_AM_AnimaCalmHD.label>
+  <TM_AM_AnimaCalmHD.description>М'яке тепло від чаю аніми та трав, що покращує настрій і відпочинок.</TM_AM_AnimaCalmHD.description>
+</LanguageData>

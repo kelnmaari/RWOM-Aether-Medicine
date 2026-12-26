@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_Letter_Parasites>{0}がエーテル寄生虫に感染しました！</TM_AM_Letter_Parasites>
+  <TM_AM_Letter_WildInfection>{0}が野生エーテル感染を発症しました！</TM_AM_Letter_WildInfection>
+  <TM_AM_Letter_NecroticBlight>{0}が壊死枯れ病に感染しました！</TM_AM_Letter_NecroticBlight>
+  <TM_AM_Letter_VoidSickness>{0}が虚無病にかかりました！</TM_AM_Letter_VoidSickness>
+  <TM_AM_Letter_Crystallosis>{0}が秘術結晶症を発症しました！</TM_AM_Letter_Crystallosis>
+  <TM_AM_CleanAirRecovery>希薄エーテルでの回復 (0-40%): {0}%</TM_AM_CleanAirRecovery>
+  <TM_AM_BalancedAetherRecovery>安定エーテルでの回復 (40-110%): {0}%</TM_AM_BalancedAetherRecovery>
+</LanguageData>

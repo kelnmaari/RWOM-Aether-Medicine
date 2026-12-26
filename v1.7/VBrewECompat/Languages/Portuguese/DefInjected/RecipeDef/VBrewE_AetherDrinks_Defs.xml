@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_MakeAetherWine.label>fermentar vinho de éter</TM_AM_MakeAetherWine.label>
+  <TM_AM_MakeAetherWine.description>Fermentar vinho de éter aromático.</TM_AM_MakeAetherWine.description>
+  <TM_AM_MakeAetherWine.jobString>A fermentar vinho de éter.</TM_AM_MakeAetherWine.jobString>
+  <TM_AM_MakeVoidGin.label>destilar gim do vazio</TM_AM_MakeVoidGin.label>
+  <TM_AM_MakeVoidGin.description>Destilar gim do vazio.</TM_AM_MakeVoidGin.description>
+  <TM_AM_MakeVoidGin.jobString>A destilar gim do vazio.</TM_AM_MakeVoidGin.jobString>
+  <TM_AM_MakeAetherBrandy.label>destilar conhaque de éter</TM_AM_MakeAetherBrandy.label>
+  <TM_AM_MakeAetherBrandy.description>Destilar conhaque de éter de luxo.</TM_AM_MakeAetherBrandy.description>
+  <TM_AM_MakeAetherBrandy.jobString>A destilar conhaque de éter.</TM_AM_MakeAetherBrandy.jobString>
+  <TM_AM_MakeAstralDawnCocktail.label>misturar aurora astral</TM_AM_MakeAstralDawnCocktail.label>
+  <TM_AM_MakeAstralDawnCocktail.description>Misturar vinho de éter e chá de anima.</TM_AM_MakeAstralDawnCocktail.description>
+  <TM_AM_MakeAstralDawnCocktail.jobString>A misturar aurora astral.</TM_AM_MakeAstralDawnCocktail.jobString>
+</LanguageData>

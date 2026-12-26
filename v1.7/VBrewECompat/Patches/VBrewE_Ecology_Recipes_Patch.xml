@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="TM_AE_AmberBerry"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/RecipeDef[defName="TM_AM_MakeAetherWine"]/ingredients</xpath>
+          <value><ingredients>
+            <li><filter><thingDefs><li>TM_AE_AmberBerry</li></thingDefs></filter><count>6</count></li>
+            <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>4</count></li>
+          </ingredients></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/RecipeDef[defName="TM_AM_MakeAetherWine"]/fixedIngredientFilter</xpath>
+          <value><fixedIngredientFilter><thingDefs><li>TM_AE_AmberBerry</li><li>RawMagicyte</li></thingDefs></fixedIngredientFilter></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="TM_AE_VoidPod"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/RecipeDef[defName="TM_AM_MakeVoidGin"]/ingredients</xpath>
+          <value><ingredients>
+            <li><filter><thingDefs><li>TM_AE_VoidPod</li></thingDefs></filter><count>5</count></li>
+            <li><filter><thingDefs><li>RawMagicyte</li></thingDefs></filter><count>5</count></li>
+          </ingredients></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/RecipeDef[defName="TM_AM_MakeVoidGin"]/fixedIngredientFilter</xpath>
+          <value><fixedIngredientFilter><thingDefs><li>TM_AE_VoidPod</li><li>RawMagicyte</li></thingDefs></fixedIngredientFilter></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="TM_AE_LightleafBud"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/RecipeDef[defName="TM_AM_MakeAetherBrandy"]/ingredients</xpath>
+          <value><ingredients>
+            <li><filter><thingDefs><li>TM_AE_LightleafBud</li></thingDefs></filter><count>4</count></li>
+            <li><filter><thingDefs><li>TM_AE_AmberBerry</li></thingDefs></filter><count>4</count></li>
+            <li><filter><thingDefs><li>TM_ManaCrystal_Anima</li><li>TM_ManaCrystal_Pure</li></thingDefs></filter><count>1</count></li>
+          </ingredients></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>/Defs/RecipeDef[defName="TM_AM_MakeAetherBrandy"]/fixedIngredientFilter</xpath>
+          <value><fixedIngredientFilter><thingDefs><li>TM_AE_LightleafBud</li><li>TM_AE_AmberBerry</li><li>TM_ManaCrystal_Anima</li><li>TM_ManaCrystal_Pure</li></thingDefs></fixedIngredientFilter></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

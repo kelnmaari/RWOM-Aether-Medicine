@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_AetherWine.label>エーテルワイン</TM_AM_AetherWine.label>
+  <TM_AM_AetherWine.description>魔法の薬草から醸造した黄金色のワイン。24時間の強力な予防（60%）を与える。</TM_AM_AetherWine.description>
+  <TM_AM_VoidGin.label>虚無ジン</TM_AM_VoidGin.label>
+  <TM_AM_VoidGin.description>苦い虚無の薬草で蒸留した紫色のジン。36時間の強力な予防（75%）を与える。</TM_AM_VoidGin.description>
+  <TM_AM_AetherBrandy.label>エーテルブランデー</TM_AM_AetherBrandy.label>
+  <TM_AM_AetherBrandy.description>熟成させた蜂蜜色の高級蒸留酒。48時間の最上級予防（80%）を与える。</TM_AM_AetherBrandy.description>
+  <TM_AM_AstralDawnCocktail.label>アストラルドーン・カクテル</TM_AM_AstralDawnCocktail.label>
+  <TM_AM_AstralDawnCocktail.description>魔力を少し回復し、24時間の予防（65%）を与える二層カクテル。</TM_AM_AstralDawnCocktail.description>
+</LanguageData>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_Letter_Parasites>{0} 感染了以太寄生虫！</TM_AM_Letter_Parasites>
+  <TM_AM_Letter_WildInfection>{0} 感染了狂野以太感染！</TM_AM_Letter_WildInfection>
+  <TM_AM_Letter_NecroticBlight>{0} 染上了坏死枯萎症！</TM_AM_Letter_NecroticBlight>
+  <TM_AM_Letter_VoidSickness>{0} 患上了虚空病！</TM_AM_Letter_VoidSickness>
+  <TM_AM_Letter_Crystallosis>{0} 患上了奥术结晶症！</TM_AM_Letter_Crystallosis>
+  <TM_AM_CleanAirRecovery>低浓度空气恢复进度 (0-40%): {0}%</TM_AM_CleanAirRecovery>
+  <TM_AM_BalancedAetherRecovery>均衡以太恢复进度 (40-110%): {0}%</TM_AM_BalancedAetherRecovery>
+</LanguageData>

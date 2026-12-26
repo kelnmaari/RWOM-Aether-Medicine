@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_AM_Letter_Parasites>{0} has contracted aether parasites!</TM_AM_Letter_Parasites>
+  <TM_AM_Letter_WildInfection>{0} has contracted wild aether infection!</TM_AM_Letter_WildInfection>
+  <TM_AM_Letter_NecroticBlight>{0} has contracted necrotic blight!</TM_AM_Letter_NecroticBlight>
+  <TM_AM_Letter_VoidSickness>{0} has come down with void sickness!</TM_AM_Letter_VoidSickness>
+  <TM_AM_Letter_Crystallosis>{0} has developed arcane crystallosis!</TM_AM_Letter_Crystallosis>
+  <TM_AM_CleanAirRecovery>Clean-air recovery (0-40%): {0}%</TM_AM_CleanAirRecovery>
+  <TM_AM_BalancedAetherRecovery>Balanced-aether recovery (40-110%): {0}%</TM_AM_BalancedAetherRecovery>
+</LanguageData>

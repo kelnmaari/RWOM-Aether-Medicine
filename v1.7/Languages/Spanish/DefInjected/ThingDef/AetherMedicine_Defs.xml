@@ -8,4 +8,22 @@
   <TM_AM_AnimaCompress.description>Compresa calmante. Alivia el agotamiento mágico y la sobrecarga de éter, otorgando una leve Gracia de Ánima.</TM_AM_AnimaCompress.description>
   <TM_AM_MiasmaPurifier.label>purificador de miasma</TM_AM_MiasmaPurifier.label>
   <TM_AM_MiasmaPurifier.description>Elixir purificador que elimina el frío necrótico, el terror del vacío y el silencio etéreo leve.</TM_AM_MiasmaPurifier.description>
+  <TM_AM_VoidVermifuge.label>vermífugo del vacío</TM_AM_VoidVermifuge.label>
+  <TM_AM_VoidVermifuge.description>Poción violeta amarga que expulsa parásitos de éter y otorga 15 días de inmunidad.</TM_AM_VoidVermifuge.description>
+  <TM_AM_AmberStabilizer.label>estabilizador de ámbar</TM_AM_AmberStabilizer.label>
+  <TM_AM_AmberStabilizer.description>Tónico dorado cálido que cura la infección de éter salvaje.</TM_AM_AmberStabilizer.description>
+  <TM_AM_LightleafInfusion.label>infusión de hojaluz</TM_AM_LightleafInfusion.label>
+  <TM_AM_LightleafInfusion.description>Infusión esmeralda que limpia la plaga necrótica del cuerpo.</TM_AM_LightleafInfusion.description>
+  <TM_AM_AetherTideTonic.label>tónico de marea de éter</TM_AM_AetherTideTonic.label>
+  <TM_AM_AetherTideTonic.description>Tónico azul plateado que restaura maná y cura la enfermedad del vacío.</TM_AM_AetherTideTonic.description>
+  <TM_AM_CrystalSolvent.label>disolvente de cristal</TM_AM_CrystalSolvent.label>
+  <TM_AM_CrystalSolvent.description>Disolvente dorado-turquesa que disuelve depósitos de cristalosis arcana.</TM_AM_CrystalSolvent.description>
+  <TM_AM_AnimaTea.label>té de anima</TM_AM_AnimaTea.label>
+  <TM_AM_AnimaTea.description>Té herbal relajante que mejora el ánimo y ofrece 12h de profilaxis etérica (45%).</TM_AM_AnimaTea.description>
+  <TM_AM_SparkJoint.label>cigarro de chispa</TM_AM_SparkJoint.label>
+  <TM_AM_SparkJoint.description>Hierba aromática con magicita. Restaura maná y ofrece 12h de profilaxis (45%).</TM_AM_SparkJoint.description>
+  <TM_AM_VoidBitters.label>amargos del vacío</TM_AM_VoidBitters.label>
+  <TM_AM_VoidBitters.description>Tintura herbal fuerte que alivia el estrés y ofrece 24h de profilaxis (60%).</TM_AM_VoidBitters.description>
+  <TM_AM_AetherAle.label>cerveza de éter</TM_AM_AetherAle.label>
+  <TM_AM_AetherAle.description>Cerveza herbal espumosa brillante con 12h de profilaxis etérica (40%).</TM_AM_AetherAle.description>
 </LanguageData>

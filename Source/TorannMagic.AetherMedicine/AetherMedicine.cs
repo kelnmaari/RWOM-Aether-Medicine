@@ -40,7 +40,12 @@ namespace TorannMagic.AetherMedicine
             "TM_AetherOverloadHD",
             "TM_AetherNecroticChillHD",
             "TM_AetherVoidDreadHD",
-            "TM_AetherMuteHD"
+            "TM_AetherMuteHD",
+            AetherDiseaseDefs.Parasites,
+            AetherDiseaseDefs.WildInfection,
+            AetherDiseaseDefs.NecroticBlight,
+            AetherDiseaseDefs.VoidSickness,
+            AetherDiseaseDefs.ArcaneCrystallosis
         };
 
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
