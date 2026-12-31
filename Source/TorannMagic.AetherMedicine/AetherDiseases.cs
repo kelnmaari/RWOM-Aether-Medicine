@@ -178,6 +178,47 @@ namespace TorannMagic.AetherMedicine
             }
         }
 
+        public void AddBurstExposure(Pawn p, int voidTicks, int crystalTicks)
+        {
+            if (p == null || p.Dead || p.health?.hediffSet == null) return;
+            float profFactor = AetherDiseaseDefs.GetProphylaxisFactor(p);
+            int scaledVoid = voidTicks > 0 ? Mathf.Max(1, Mathf.RoundToInt(voidTicks * profFactor)) : 0;
+            int scaledCrystal = crystalTicks > 0 ? Mathf.Max(1, Mathf.RoundToInt(crystalTicks * profFactor)) : 0;
+            if (scaledVoid <= 0 && scaledCrystal <= 0) return;
+
+            if (!exposures.TryGetValue(p.thingIDNumber, out ExposureRecord rec))
+            {
+                rec = new ExposureRecord();
+                exposures[p.thingIDNumber] = rec;
+            }
+            if (scaledVoid > 0 && !HasHediff(p, AetherDiseaseDefs.VoidSickness))
+            {
+                rec.voidTicks += scaledVoid;
+                if (rec.voidTicks >= VoidVacuumTrigger)
+                {
+                    rec.voidTicks = 0;
+                    TryInfect(p, AetherDiseaseDefs.VoidSickness, "TM_AM_Letter_VoidSickness");
+                }
+            }
+            if (scaledCrystal > 0 && !HasHediff(p, AetherDiseaseDefs.ArcaneCrystallosis))
+            {
+                rec.crystalTicks += scaledCrystal;
+                if (rec.crystalTicks >= CrystalTrigger)
+                {
+                    rec.crystalTicks = 0;
+                    TryInfect(p, AetherDiseaseDefs.ArcaneCrystallosis, "TM_AM_Letter_Crystallosis");
+                }
+            }
+            if (rec.IsEmpty)
+                exposures.Remove(p.thingIDNumber);
+        }
+
+        internal int GetVoidExposureTicks(Pawn p) =>
+            p != null && exposures.TryGetValue(p.thingIDNumber, out ExposureRecord rec) ? rec.voidTicks : 0;
+
+        internal int GetCrystalExposureTicks(Pawn p) =>
+            p != null && exposures.TryGetValue(p.thingIDNumber, out ExposureRecord rec) ? rec.crystalTicks : 0;
+
         internal void UpdatePawnExposure(Pawn p, LocalAetherCellSample s, int dt)
         {
             float profFactor = AetherDiseaseDefs.GetProphylaxisFactor(p);

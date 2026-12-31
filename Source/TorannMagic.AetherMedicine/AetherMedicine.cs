@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using RimWorld;
 using TorannMagic.AetherFlow;
+using TorannMagic.Core;
 using Verse;
 
 namespace TorannMagic.AetherMedicine
@@ -9,12 +10,55 @@ namespace TorannMagic.AetherMedicine
     [StaticConstructorOnStartup]
     public static class AetherMedicineStartup
     {
+        private static bool subscribed;
+
         static AetherMedicineStartup()
         {
-            LongEventHandler.ExecuteWhenFinished(LinkEcologySynergy);
+            LongEventHandler.ExecuteWhenFinished(LinkCrossAddonSynergies);
+            EnsureSubscribed();
         }
 
-        private static void LinkEcologySynergy()
+        public static void EnsureSubscribed()
+        {
+            if (subscribed) return;
+            subscribed = true;
+            RWoMEvents.AetherSilenceDetonated += OnSilenceDetonated;
+            RWoMEvents.RelicResolved += OnRelicResolved;
+        }
+
+        private static void OnSilenceDetonated(AetherSilenceDetonatedEvent ev)
+        {
+            if (ev.Map?.mapPawns == null) return;
+            var tracker = ev.Map.GetComponent<MapComponent_AetherDiseaseTracker>();
+            if (tracker == null) return;
+            float r = ev.Radius + 2f;
+            float rSq = r * r;
+            var pawns = ev.Map.mapPawns.FreeColonistsAndPrisonersSpawned;
+            for (int i = 0; i < pawns.Count; i++)
+            {
+                Pawn p = pawns[i];
+                if (p == null || p.Dead || !p.Spawned) continue;
+                if (p.Position.DistanceToSquared(ev.Center) <= rSq)
+                    tracker.AddBurstExposure(p, voidTicks: 7500, crystalTicks: 0);
+            }
+        }
+
+        private static void OnRelicResolved(RelicResolvedEvent ev)
+        {
+            if (!ev.Backlashed || ev.Map?.mapPawns == null) return;
+            var tracker = ev.Map.GetComponent<MapComponent_AetherDiseaseTracker>();
+            if (tracker == null) return;
+            var pawns = ev.Map.mapPawns.FreeColonistsAndPrisonersSpawned;
+            for (int i = 0; i < pawns.Count; i++)
+            {
+                Pawn p = pawns[i];
+                if (p == null || p.Dead || !p.Spawned) continue;
+                if (p.Position.DistanceToSquared(ev.Position) <= 36)
+                    tracker.AddBurstExposure(p, voidTicks: 3000, crystalTicks: 6000);
+            }
+        }
+
+        private static void LinkCrossAddonSynergies()
         {
             // Optional synergy with RWoM: Aether Ecology — allow Anima Fronds in the compress recipe.
             ThingDef frond = DefDatabase<ThingDef>.GetNamedSilentFail("TM_AE_AnimaFrond");
@@ -25,6 +69,29 @@ namespace TorannMagic.AetherMedicine
                 compressRecipe.defaultIngredientFilter?.SetAllow(frond, true);
                 Log.Message("[RWoM: Aether Medicine] Linked Anima Frond synergy from RWoM: Aether Ecology.");
             }
+
+            // Optional synergy with RWoM: Aether Trade — allow Anima canisters to fuel Stabilization Pods.
+            ThingDef animaCanister = DefDatabase<ThingDef>.GetNamedSilentFail("TM_AT_Canister_Anima");
+            ThingDef podDef = DefDatabase<ThingDef>.GetNamedSilentFail("TM_AM_StabilizationPod");
+            var refuelProps = podDef?.GetCompProperties<CompProperties_Refuelable>();
+            if (animaCanister != null && refuelProps?.fuelFilter != null)
+            {
+                refuelProps.fuelFilter.SetAllow(animaCanister, true);
+                Log.Message("[RWoM: Aether Medicine] Linked Anima Canister fuel synergy from RWoM: Aether Trade.");
+            }
+
+            // Optional synergy with RWoM: Aetheric Bestiary — allow Hydra Blood / Phoenix Ash as remedy alternatives.
+            AllowIngredient("TM_AM_MakeAmberStabilizer", "TM_AB_HydraBlood");
+            AllowIngredient("TM_AM_MakeLightleafInfusion", "TM_AB_PhoenixAsh");
+        }
+
+        private static void AllowIngredient(string recipeDefName, string thingDefName)
+        {
+            ThingDef item = DefDatabase<ThingDef>.GetNamedSilentFail(thingDefName);
+            RecipeDef recipe = DefDatabase<RecipeDef>.GetNamedSilentFail(recipeDefName);
+            if (item == null || recipe?.fixedIngredientFilter == null) return;
+            recipe.fixedIngredientFilter.SetAllow(item, true);
+            recipe.defaultIngredientFilter?.SetAllow(item, true);
         }
     }
 
