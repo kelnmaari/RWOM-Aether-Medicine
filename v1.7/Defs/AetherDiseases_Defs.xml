@@ -9,7 +9,7 @@
     <defaultLabelColor>(0.76, 0.42, 0.96)</defaultLabelColor>
     <isBad>true</isBad>
     <makesSickThought>true</makesSickThought>
-    <tendable>true</tendable>
+    <tendable>false</tendable>
     <initialSeverity>0.25</initialSeverity>
     <maxSeverity>1.0</maxSeverity>
     <stages>
